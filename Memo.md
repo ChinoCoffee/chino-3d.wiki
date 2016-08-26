@@ -41,7 +41,7 @@ GPLVM による Manifold を作成したフォント間の形状補間
 
 #### RNN 的アプローチ
 
-RNN + Mixture Density Networks による線の作成
+[sketch-rnn by hardmaru](https://github.com/hardmaru/sketch-rnn) - RNN + Mixture Density Networks による線の作成
 
 #### ロボティクス的アプローチ
 
