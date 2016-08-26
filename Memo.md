@@ -57,7 +57,7 @@ Mathias Eitz, James Hays and Marc Alexa](http://cybertron.cg.tu-berlin.de/eitz/p
 
 ### 水彩レンダリング
 
-[http://artineering.io/articles/Art-directed-Watercolor-Rendered-Animation/](Art-directed Watercolor Rendered Animation)
+[Art-directed Watercolor Rendered Animation](http://artineering.io/articles/Art-directed-Watercolor-Rendered-Animation/)
 
 ### DNN を用いた手法
 
