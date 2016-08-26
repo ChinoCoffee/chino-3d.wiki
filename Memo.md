@@ -1,0 +1,55 @@
+チノちゃんの NPR (Non-photorealistic rendering) なイラストを 3D モデルからコンピュータで生成する手法を素人なりに検討する。
+
+Blender の FreeStyle 実装を参照する。必要なモジュールを Python で作成する。
+
+## レンダリング用パイプラインの構築
+
+大別して、
+
+1. 輪郭線を崩すステップ
+2. 色彩（色）に特徴をつけるステップ
+3. アニメーション
+
+## 輪郭線
+
+物体のアタリはすでに存在する3Dモデルからのレンダリングにより担保されている。問題はどのように崩すか。
+
+人間は両眼からの視覚情報から三次元オブジェクトを推定する不良設定問題。
+
+三次元でレンダリングされた物体の正しい輪郭線が、二次元イラストでの正しい輪郭線とは成り得ない。
+
+### 二次元の嘘をどう表現するか
+
+
+
+### Elliptic Fourier Descriptor
+
+### ストロークのシミュレーション
+
+人間の腕の経路計画問題。自由度を考慮しながら IK を解く
+
+
+### RNN + Mixture Density Networks による線の作成
+
+
+
+### スケッチのデータセット(20,000枚)
+
+[How Do Humans Sketch Objects? ACM Transactions on Graphics (Proc. SIGGRAPH 2012)
+Mathias Eitz, James Hays and Marc Alexa](http://cybertron.cg.tu-berlin.de/eitz/projects/classifysketch/)
+
+## 色彩
+
+### DNN を用いた手法
+
+[neural style](https://github.com/jcjohnson/neural-style)
+
+## アニメーション
+
+### 自然な中割りを獲得する
+
+ただ等間隔なタイムステップでレンダリングしても不自然さが発生する
+
+問題は、人間にとって特徴的？（印象的？）な量子化手法
+
+[Style-based Inverse Kinematics](http://grail.cs.washington.edu/projects/styleik/)
