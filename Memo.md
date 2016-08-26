@@ -12,6 +12,9 @@ Blender の FreeStyle 実装を参照する。必要なモジュールを Python
 
 ## 輪郭線
 
+### 二次元の嘘をどう表現するか
+
+
 物体のアタリはすでに存在する3Dモデルからのレンダリングにより担保されている。問題はどのように崩すか。
 
 人間は両眼からの視覚情報から三次元オブジェクトを推定する不良設定問題。
@@ -20,27 +23,38 @@ Blender の FreeStyle 実装を参照する。必要なモジュールを Python
 
 輪郭線の美しさは、人間の中に存在する単なる三次元的ではない（おそらく二次元的な？それとも混合したもの？）別の尺度によって評価されている
 
-### 二次元の嘘をどう表現するか
-
-
 
 ### Elliptic Fourier Descriptor
 
+閉曲線の評価。
+
+GPLVM による Manifold を作成したフォント間の形状補間
+
+[Learning a Manifold of Fonts](http://vecg.cs.ucl.ac.uk/Projects/projects_fonts/projects_fonts.html)
+
 ### ストロークのシミュレーション
+
+#### RNN 的アプローチ
+
+RNN + Mixture Density Networks による線の作成
+
+#### ロボティクス的アプローチ
 
 人間の腕の経路計画問題。自由度を考慮しながら IK を解く
 
 
-### RNN + Mixture Density Networks による線の作成
+#### 参考文献
 
-
-
-### スケッチのデータセット(20,000枚)
+スケッチのデータセット(20,000枚)
 
 [How Do Humans Sketch Objects? ACM Transactions on Graphics (Proc. SIGGRAPH 2012)
 Mathias Eitz, James Hays and Marc Alexa](http://cybertron.cg.tu-berlin.de/eitz/projects/classifysketch/)
 
 ## 色彩
+
+### 水彩レンダリング
+
+
 
 ### DNN を用いた手法
 
