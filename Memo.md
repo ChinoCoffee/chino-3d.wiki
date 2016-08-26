@@ -1,4 +1,4 @@
-チノちゃんの NPR (Non-photorealistic rendering) なイラストを 3D モデルからコンピュータで生成する手法を素人なりに検討する。
+チノちゃんの NPR (Non-photorealistic rendering) なイラストを 3D モデルから生成する手法を素人なりに検討する。
 
 Blender の FreeStyle 実装を参照する。必要なモジュールを Python で作成する。
 
