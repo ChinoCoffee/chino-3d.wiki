@@ -39,7 +39,7 @@ Closed contour (閉曲線?) の特徴抽出手法の一つ。
 
 #### RNN 的アプローチ
 
-[sketch-rnn by hardmaru](https://github.com/hardmaru/sketch-rnn) - RNN + Mixture Density Networks による線の作成
+[sketch-rnn by hardmaru](https://github.com/hardmaru/sketch-rnn) - RNN + Mixture Density Networks による偽漢字の生成
 
 #### ロボティクス的アプローチ
 
