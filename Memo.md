@@ -62,6 +62,8 @@ Mathias Eitz, James Hays and Marc Alexa](http://cybertron.cg.tu-berlin.de/eitz/p
 
 ## アニメーション
 
+当分先の話になるが VR などで表現されるキャラクターの構築に重要
+
 ### 自然な中割りを獲得する
 
 ただ等間隔なタイムステップでレンダリングしても不自然さが発生する
