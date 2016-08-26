@@ -53,3 +53,5 @@ Mathias Eitz, James Hays and Marc Alexa](http://cybertron.cg.tu-berlin.de/eitz/p
 問題は、人間にとって特徴的？（印象的？）な量子化手法
 
 [Style-based Inverse Kinematics](http://grail.cs.washington.edu/projects/styleik/)
+
+PDF によって表現されたキャラクターモーションのうち、もっとも特徴的なタイムステップを獲得する手法を考える
