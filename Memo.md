@@ -38,7 +38,7 @@ Closed contour (閉曲線?) の特徴抽出手法の一つ。
 
 #### RNN 的アプローチ
 
-[sketch-rnn by hardmaru](https://github.com/hardmaru/sketch-rnn) - RNN + Mixture Density Networks による偽漢字の生成
+[sketch-rnn by hardmaru](https://github.com/hardmaru/sketch-rnn) - RNN + Mixture Density Networks による偽漢字の生成。人間の物理的制約や文化的コンテクストを内包したストロークの manifold を獲得できると考えられる
 
 #### ロボティクス的アプローチ
 
