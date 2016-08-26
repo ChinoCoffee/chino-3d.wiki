@@ -29,7 +29,7 @@ Blender の FreeStyle 実装を参照する。必要なモジュールを Python
 
 ### Elliptic Fourier Descriptor
 
-閉曲線の評価。
+閉曲線 (closed contour) の特徴抽出手法の一つ。
 
 GPLVM による Manifold を作成したフォント間の形状補間
 
