@@ -11,7 +11,7 @@
 
 ## <a name="rp1">1. 輪郭線の抽出</a>
 
-Blender の [Freestyle](https://www.blender.org/manual/en/render/freestyle/index.html) 実装を参照する。必要なモジュールを Python で作成する。
+Blender の [Freestyle](https://www.blender.org/manual/en/render/freestyle/index.html) 実装を参照する。その他、必要なモジュールを Python で作成する。また法線情報も別に保存する。
 
 
 ## <a name="rp2">2. 輪郭線を崩す</a>
