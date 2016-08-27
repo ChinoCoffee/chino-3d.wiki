@@ -45,8 +45,7 @@ Closed contour (閉曲線?) の特徴量抽出手法の一つ。
 [Learning a Manifold of Fonts. Neill D.F. Campbell and Jan Kautz, SIGGRAPH 2014](http://vecg.cs.ucl.ac.uk/Projects/projects_fonts/projects_fonts.html) - EFD と GPLVM による manifold を用いたフォント間の形状補間
 
 
-
-#### データセット
+### ストロークのベクター形式のデータセット
 
 スケッチのデータセット(20,000枚)
 
