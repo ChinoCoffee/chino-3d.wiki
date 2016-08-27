@@ -85,7 +85,7 @@ VR などで表現されるキャラクターモーションの作成に重要�
 
 [Style-based inverse kinematics. GROCHOW, K., MARTIN, S. L., HERTZMANN, A., AND POPOVIĆ, Z. ACM Transactions on Graphics 2004.](http://grail.cs.washington.edu/projects/styleik/) - GPLVM によって表現されたモーションを獲得する手法（[YouTube](https://www.youtube.com/watch?v=X5Z7ZJ39zAA)）。
 
-上の研究によりモーションの PDF が生成できるので、そこからもっとも特徴的な（人間にとって印象的な）タイムステップを獲得する手法を考える。
+上の研究によりモーションの PDF が生成できるので、そこから人間にとって自然なタイムステップを獲得する手法を考える。
 
 # 参考文献
 
