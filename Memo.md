@@ -4,18 +4,18 @@
 
 # レンダリング用パイプラインの構築
 
-1. 輪郭線の抽出
-2. 輪郭線を崩す
-3. 色彩に風味をつける
-4. アニメーション
+* [1. 輪郭線の抽出](#rp1)
+* [2. 輪郭線を崩す](#rp2)
+* [3. 色彩に風味をつける](#rp3)
+* [4. アニメーション](#rp4)
 
 
-## 1. 輪郭線の抽出
+## <a name="rp1">1. 輪郭線の抽出</a>
 
 Blender の [Freestyle](https://www.blender.org/manual/en/render/freestyle/index.html) 実装を参照する。必要なモジュールを Python で作成する。
 
 
-## 2. 輪郭線を崩す
+## <a name="rp2">2. 輪郭線を崩す</a>
 
 ### 二次元の嘘をどう表現するか
 
@@ -53,7 +53,7 @@ Closed contour の特徴量抽出手法の一つ。
 [How Do Humans Sketch Objects? ACM Transactions on Graphics (Proc. SIGGRAPH 2012)
 Mathias Eitz, James Hays and Marc Alexa](http://cybertron.cg.tu-berlin.de/eitz/projects/classifysketch/)
 
-## 3. 色彩に風味をつける
+## <a name="rp3">3. 色彩に風味をつける</a>
 
 ### 水彩レンダリング
 
@@ -63,7 +63,7 @@ Mathias Eitz, James Hays and Marc Alexa](http://cybertron.cg.tu-berlin.de/eitz/p
 
 [neural style](https://github.com/jcjohnson/neural-style)
 
-## 4. アニメーション
+## <a name="rp4">4. アニメーション</a>
 
 当分先の話になるが VR などで表現されるキャラクターの構築に重要。
 
