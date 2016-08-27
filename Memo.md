@@ -26,12 +26,6 @@ Blender の FreeStyle 実装を参照する。必要なモジュールを Python
 
 また、キャラクターのとる体勢についても、現実世界とはすこし違う刺激的・印象的なものであることが多い。
 
-### Elliptic Fourier Descriptor (EFD)
-
-Closed contour (閉曲線?) の特徴抽出手法の一つ。
-
-[Learning a Manifold of Fonts. Neill D.F. Campbell and Jan Kautz, SIGGRAPH 2014](http://vecg.cs.ucl.ac.uk/Projects/projects_fonts/projects_fonts.html) - EFD と GPLVM による manifold を用いたフォント間の形状補間
-
 ### ストロークのシミュレーション
 
 #### ロボティクス的アプローチ
@@ -41,6 +35,15 @@ Closed contour (閉曲線?) の特徴抽出手法の一つ。
 #### RNN 的アプローチ
 
 [sketch-rnn by hardmaru](https://github.com/hardmaru/sketch-rnn) - RNN + Mixture Density Networks による偽漢字の生成。人間の物理的制約や文化的コンテクストを内包したストロークの manifold を獲得できると考えられる
+
+### 輪郭線の評価・特徴量抽出
+
+#### Elliptic Fourier Descriptor (EFD)
+
+Closed contour (閉曲線?) の特徴量抽出手法の一つ。
+
+[Learning a Manifold of Fonts. Neill D.F. Campbell and Jan Kautz, SIGGRAPH 2014](http://vecg.cs.ucl.ac.uk/Projects/projects_fonts/projects_fonts.html) - EFD と GPLVM による manifold を用いたフォント間の形状補間
+
 
 
 #### データセット
