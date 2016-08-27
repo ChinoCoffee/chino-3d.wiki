@@ -40,7 +40,7 @@ Blender の [Freestyle](https://www.blender.org/manual/en/render/freestyle/index
 
 #### NN 的アプローチ
 
-[sketch-rnn by hardmaru](https://github.com/hardmaru/sketch-rnn) - RNN + Mixture Density Networks による偽漢字の生成。人間の物理的制約や文化的コンテクストを内包したストロークを獲得できるのではないか。
+[sketch-rnn by hardmaru](https://github.com/hardmaru/sketch-rnn) - RNN と Mixture Density Networks による偽漢字の生成。人間の物理的制約や文化的コンテクストを内包したストロークを獲得できるのではないか。
 
 ### ストロークのクリーニング
 
