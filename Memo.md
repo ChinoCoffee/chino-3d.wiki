@@ -81,7 +81,7 @@ VR などで表現されるキャラクターモーションの作成に重要�
 
 ### 自然な中割りを獲得する
 
-[Style-based inverse kinematics. GROCHOW, K., MARTIN, S. L., HERTZMANN, A., AND POPOVIĆ, Z. ACM Transactions on Graphics 2004.](http://grail.cs.washington.edu/projects/styleik/) - GPLVM によって表現されたキャラクターモーションを獲得する手法。
+[Style-based inverse kinematics. GROCHOW, K., MARTIN, S. L., HERTZMANN, A., AND POPOVIĆ, Z. ACM Transactions on Graphics 2004.](http://grail.cs.washington.edu/projects/styleik/) - GPLVM によって表現されたキャラクターモーションを獲得する手法（[YouTube](https://www.youtube.com/watch?v=X5Z7ZJ39zAA)）。
 
 モーションの PDF は生成できるので、そこからもっとも特徴的な（人間にとって印象的な）タイムステップを獲得する手法を考える。
 
