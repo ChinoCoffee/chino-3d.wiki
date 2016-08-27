@@ -71,7 +71,7 @@ Mathias Eitz, James Hays and Marc Alexa](http://cybertron.cg.tu-berlin.de/eitz/p
 
 [jcjohnson/neural-style](https://github.com/jcjohnson/neural-style) - Torch implementation of neural style algorithm
 
-[Artistic style transfer for videos by Manuel Ruder, Alexey Dosovitskiy, Thomas Brox](http://arxiv.org/abs/1604.08610) - アニメーションのような連続したフレームでも一貫性をもってスタイルを維持できている（[YouTube](https://www.youtube.com/watch?v=Khuj4ASldmU)）。
+[Artistic style transfer for videos by Manuel Ruder, Alexey Dosovitskiy, Thomas Brox](http://arxiv.org/abs/1604.08610) - アニメーションのような連続したフレームでも一貫性をもってスタイル変換できている（[YouTube](https://www.youtube.com/watch?v=Khuj4ASldmU)）。
 
 # アニメーション
 
