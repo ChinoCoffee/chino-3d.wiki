@@ -55,7 +55,7 @@ ACM Transactions on Graphics (SIGGRAPH), 2016](http://hi.cs.waseda.ac.jp/~esimo/
 
 Closed contour の特徴量抽出手法の一つ。
 
-[Learning a Manifold of Fonts. Neill D.F. Campbell and Jan Kautz, SIGGRAPH 2014](http://vecg.cs.ucl.ac.uk/Projects/projects_fonts/projects_fonts.html) - EFD と GPLVM による manifold を用いたフォント間の形状補間（[Vimeo](https://vimeo.com/166629502)）
+[Learning a Manifold of Fonts. Neill D.F. Campbell and Jan Kautz, SIGGRAPH 2014](http://vecg.cs.ucl.ac.uk/Projects/projects_fonts/projects_fonts.html) - EFD と GPLVM による manifold を用いたフォント間の形状補間。
 
 
 ### ストロークのベクター形式のデータセット
@@ -67,7 +67,7 @@ Mathias Eitz, James Hays and Marc Alexa](http://cybertron.cg.tu-berlin.de/eitz/p
 
 ### 水彩レンダリング
 
-[Art-directed Watercolor Rendered Animation, Montesdeoca, Santiago E.; Seah, Hock-Soon; Rall, Hans-Martin, NPAR’16 Proceedings of the Workshop on Non-Photorealistic Animation and Rendering](http://artineering.io/articles/Art-directed-Watercolor-Rendered-Animation/)
+[Art-directed Watercolor Rendered Animation, Montesdeoca, Santiago E.; Seah, Hock-Soon; Rall, Hans-Martin, NPAR’16 Proceedings of the Workshop on Non-Photorealistic Animation and Rendering](http://artineering.io/articles/Art-directed-Watercolor-Rendered-Animation/) - 水彩の技法や性質からアルゴリズムを構築しレンダリングパイプラインを作成している。また GPU での高速化も行っている（[Vimeo](https://vimeo.com/166629502)）。
 
 ### NN 的アプローチ（Neural Style Transfer）
 
