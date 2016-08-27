@@ -51,7 +51,7 @@ ACM Transactions on Graphics (SIGGRAPH), 2016](http://hi.cs.waseda.ac.jp/~esimo/
 
 ### 輪郭線の評価・特徴量抽出
 
-#### Elliptic Fourier Descriptor (EFD)
+#### Elliptic Fourier descriptors (EFD)
 
 Closed contour の特徴量抽出手法の一つ。
 
