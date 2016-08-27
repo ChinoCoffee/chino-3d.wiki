@@ -1,8 +1,16 @@
-チノちゃんの NPR (Non-photorealistic rendering) なイラスト・アニメーションを 3D モデルから生成する手法を素人なりに検討する。
+チノちゃんの NPR なイラスト・アニメーションを 3D モデルから生成する手法を素人なりに検討する。
 
-このプロジェクトの目標は、手描きで作成された絵とほぼ同等のクオリティのイラストを3Dモデルから生成するソフトウェアを開発することである。生成に必要なパラメータはユーザが操作したり、あるいは統計的機械学習により獲得し適用する。
+このプロジェクトの目標は、手描きで作成された絵とほぼ同等のクオリティのイラストを3Dモデルから生成するソフトウェアを作成することである。生成に必要なパラメータはユーザが操作したり、あるいは統計的機械学習により獲得し適用する。
 
 *ざっくばらんに書いているので筆者の主観や不正確な記述が含まれています。引き続き更新中です。*
+
+
+## コンピュータを濃く活用したイラスト作成
+
+昨今 Deep Learning ムーブメントなどにより [waifu2x](https://github.com/nagadomi/waifu2x) のように高品質なアップコンバーターが発表され活用されている。また [DCGANを使ってコンピュータにイラストを描かせる](https://nico-opendata.jp/ja/index.html)ような試みが行われている。さらに従来の写実的ではない 3D レンダリング手法 NPR (Non-photorealistic rendering) がオープンソースの3Dソフトウェアである Blender 等で扱えるようになり、商用漫画に用いられたりしている。
+
+従来とは全く異なるコンピュータを濃く使用したイラスト・マンガの作成方法の探求が行われている。
+
 
 # レンダリングパイプラインの構築
 
@@ -28,9 +36,17 @@ Blender の [Freestyle](https://www.blender.org/manual/en/render/freestyle/index
 
 人間が視覚から三次元物体を認知するプロセスは、両眼の視覚情報から三次元オブジェクトを推定する不良設定問題である。そのため人間は太陽が頭上から光を投影する常識等、視覚だけでなく様々な情報を利用して物体を視ている [\[1\]](#ref1)。
 
-3Dソフトウェアでレンダリングされた物体の輪郭線は冷たい印象を感じたりする。二次元イラストでのもっともらしい輪郭線はイラストレーターによってそれぞれ異なるが、おそらく二次元イラストでの輪郭線の美しさは、単なる三次元から二次元への投影図の正確さだけではない尺度（ゲシュタルト心理学や文化的コンテクストなど）によって評価されうる。
+3Dソフトウェアでレンダリングされた物体の輪郭線は手描きの二次元イラストとは違う印象を与えることがある。二次元イラストでのもっともらしい輪郭線はイラストレーターによってそれぞれ異なるが、おそらく二次元イラストでの輪郭線の美しさは、単なる三次元から二次元への投影図の正確さだけではない尺度（ゲシュタルト心理学や文化的コンテクストなど）によって評価されうる。
 
-いくつかヒントはあるかもしれない。たとえばイラストを観察してみると目などの人の顔での特徴的な部分が歪められ拡大されている場合が多い。正確な投影だとパーツが潰れてしまうような方向からの場合、審美的側面からパーツが潰れないよう歪めて描かれるのかもしれない（あるいは、そもそもそのような構図でイラストが描かれたりすることは無いのかもしれない）。
+いくつかヒントはあるかもしれない。たとえば以下のように3Dキャラクターは画面レイアウトに応じて目などの特徴的な部分が立体的にかなり歪められていることがある。
+
+
+<blockquote class="twitter-tweet" data-conversation="none" data-lang="en"><p lang="ja" dir="ltr"><a href="https://twitter.com/kohta0130">@kohta0130</a> この動画がウケてるみたいだから、セミナーのとき一番会場が湧いた動画もアップしとこうかな。 <a href="https://t.co/3ZKXQozpDM">pic.twitter.com/3ZKXQozpDM</a></p>&mdash; 森江康太 Kohta Morie (@kohta0130) <a href="https://twitter.com/kohta0130/status/717555450799984640">April 6, 2016</a></blockquote>
+
+<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+
+正確な投影だとパーツが潰れてしまうような方向からの場合、審美的側面からパーツが潰れないよう歪めて描かれるのかもしれない（あるいは、そもそもそのような構図でイラストが描かれたりすることは無いのかもしれない）。
 
 また、キャラクターのとる体勢についても、現実世界とはすこし違う刺激的・印象的なものであることが多い。もしかすると、一段階戻って三次元的なモデルの編集も必要かもしれない（しかしどのようなパラメータが必要になるのか今のところ思いつかない）。
 
@@ -66,7 +82,7 @@ Closed contour の特徴量抽出手法の一つ。
 ### ストロークのベクター形式のデータセット
 
 [How Do Humans Sketch Objects? ACM Transactions on Graphics (Proc. SIGGRAPH 2012)
-Mathias Eitz, James Hays and Marc Alexa](http://cybertron.cg.tu-berlin.de/eitz/projects/classifysketch/) - 素人による200カテゴリについてのスケッチのデータセット(20,000枚)。多クラスSVMによるカテゴリ判別の正解率は56%（人間の場合73%）。t-SNE による manifold 生成など。
+Mathias Eitz, James Hays and Marc Alexa](http://cybertron.cg.tu-berlin.de/eitz/projects/classifysketch/) - 素人による250カテゴリについてのスケッチのデータセット(20,000枚)。多クラスSVMによるカテゴリ判別の正解率は56%（人間の場合73%）。t-SNE による manifold 生成など。
 
 
 
@@ -90,9 +106,7 @@ VR などで表現されるキャラクターモーション生成において�
 
 ### 自然な中割りを獲得する
 
-[Style-based inverse kinematics. GROCHOW, K., MARTIN, S. L., HERTZMANN, A., AND POPOVIĆ, Z. ACM Transactions on Graphics 2004.](http://grail.cs.washington.edu/projects/styleik/) - GPLVM によって表現されたモーションを獲得する手法（[YouTube](https://www.youtube.com/watch?v=X5Z7ZJ39zAA)）。
-
-上の研究によりモーションの混合分布が生成できるので、そこからアニメ的に自然な時間表現の経路を考える。もしかしたら、あるフレームでは早く時間を進めたり遅くしたり、あるいはスキップするような Easing Function を機械学習で獲得し適用することで自然な感じに近づくのかもしれない。
+[Style-based inverse kinematics. GROCHOW, K., MARTIN, S. L., HERTZMANN, A., AND POPOVIĆ, Z. ACM Transactions on Graphics 2004.](http://grail.cs.washington.edu/projects/styleik/) - GPLVM によって表現されたモーションを獲得する手法（[YouTube](https://www.youtube.com/watch?v=X5Z7ZJ39zAA)）。上の研究によりモーションの混合分布が生成できるので、そこからアニメ的に自然な時間表現の経路を考える。もしかしたら、あるフレームでは早く時間を進めたり遅くしたり、あるいはスキップするような Easing Function を機械学習で獲得し適用することで自然な感じに近づくのかもしれない。
 
 # 参考文献
 
