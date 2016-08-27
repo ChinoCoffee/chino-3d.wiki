@@ -56,10 +56,8 @@ Closed contour の特徴量抽出手法の一つ。
 
 ### ストロークのベクター形式のデータセット
 
-スケッチのデータセット(20,000枚)
-
 [How Do Humans Sketch Objects? ACM Transactions on Graphics (Proc. SIGGRAPH 2012)
-Mathias Eitz, James Hays and Marc Alexa](http://cybertron.cg.tu-berlin.de/eitz/projects/classifysketch/)
+Mathias Eitz, James Hays and Marc Alexa](http://cybertron.cg.tu-berlin.de/eitz/projects/classifysketch/) - 素人による200カテゴリについてのスケッチのデータセット(20,000枚)
 
 ## <a name="rp3">3. 色彩に風味をつける</a>
 
