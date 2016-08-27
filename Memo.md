@@ -21,7 +21,7 @@ Blender の [Freestyle](https://www.blender.org/manual/en/render/freestyle/index
 
 アタリはすでに存在する3Dモデルからのレンダリングにより担保されている。問題はどのように崩すか。
 
-人間が三次元物体を知覚するプロセスは、両眼の視覚情報から三次元オブジェクトを推定する不良設定問題である。
+人間が三次元物体を知覚するプロセスは、両眼の視覚情報から三次元オブジェクトを推定する不良設定問題である。そのため、人間は太陽の方向や文化的コンテクスト等を用い、視覚だけでは足りない情報を補いながら物体を視ている [\[1\]](#ref1)。
 
 三次元でレンダリングされた物体の輪郭線は、二次元イラストでのもっともらしい輪郭線とは異なる。おそらく二次元イラストでの輪郭線の美しさは、単なる三次元的ではない別の尺度（2Dや文化的コンテクスト）によって評価されている
 
@@ -75,3 +75,7 @@ Mathias Eitz, James Hays and Marc Alexa](http://cybertron.cg.tu-berlin.de/eitz/p
 [Style-based inverse kinematics. GROCHOW, K., MARTIN, S. L., HERTZMANN, A., AND POPOVIĆ, Z. ACM Transactions on Graphics 2004.](http://grail.cs.washington.edu/projects/styleik/) - GPLVM によって表現されたキャラクターモーションを獲得する手法。
 
 モーションの PDF は生成できるので、そこからもっとも特徴的な（人間にとって印象的な）タイムステップを獲得する手法を考える
+
+# 参考文献
+
+<a name="ref1">[1] Snowden, R. J., Thompson, P., & Troscianko, T. (2006). Basic vision: An introduction to visual perception. Oxford: Oxford University Press.</a>
