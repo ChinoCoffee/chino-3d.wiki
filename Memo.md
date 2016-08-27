@@ -34,7 +34,7 @@ Blender の FreeStyle 実装を参照する。必要なモジュールを Python
 
 #### RNN 的アプローチ
 
-[sketch-rnn by hardmaru](https://github.com/hardmaru/sketch-rnn) - RNN + Mixture Density Networks による偽漢字の生成。人間の物理的制約や文化的コンテクストを内包したストロークの manifold を獲得できると考えられる
+[sketch-rnn by hardmaru](https://github.com/hardmaru/sketch-rnn) - RNN + Mixture Density Networks による偽漢字の生成。人間の物理的制約や文化的コンテクストを内包したストロークを獲得できると考えられる
 
 ### 輪郭線の評価・特徴量抽出
 
