@@ -26,11 +26,11 @@ Blender の FreeStyle 実装を参照する。必要なモジュールを Python
 
 また、キャラクターのとる体勢についても、現実世界とはすこし違う刺激的・印象的なものであることが多い。
 
-### Elliptic Fourier Descriptor
+### Elliptic Fourier Descriptor (EFD)
 
 Closed contour (閉曲線?) の特徴抽出手法の一つ。
 
-[Learning a Manifold of Fonts. Neill D.F. Campbell and Jan Kautz, SIGGRAPH 2014](http://vecg.cs.ucl.ac.uk/Projects/projects_fonts/projects_fonts.html) - GPLVM による manifold を用いたフォント間の形状補間
+[Learning a Manifold of Fonts. Neill D.F. Campbell and Jan Kautz, SIGGRAPH 2014](http://vecg.cs.ucl.ac.uk/Projects/projects_fonts/projects_fonts.html) - EFD と GPLVM による manifold を用いたフォント間の形状補間
 
 ### ストロークのシミュレーション
 
