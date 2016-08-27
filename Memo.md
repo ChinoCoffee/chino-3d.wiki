@@ -34,13 +34,13 @@ Closed contour (閉曲線?) の特徴抽出手法の一つ。
 
 ### ストロークのシミュレーション
 
-#### RNN 的アプローチ
-
-[sketch-rnn by hardmaru](https://github.com/hardmaru/sketch-rnn) - RNN + Mixture Density Networks による偽漢字の生成。人間の物理的制約や文化的コンテクストを内包したストロークの manifold を獲得できると考えられる
-
 #### ロボティクス的アプローチ
 
 人間の手と腕の経路計画問題。人間の肩から先は７自由度と言われているが、一般にペンタブや液タブで線を入力する際の時間などを考慮すると、人間が描ける線の種類は自ずと狭まる（次元圧縮できる）と考えられる。
+
+#### RNN 的アプローチ
+
+[sketch-rnn by hardmaru](https://github.com/hardmaru/sketch-rnn) - RNN + Mixture Density Networks による偽漢字の生成。人間の物理的制約や文化的コンテクストを内包したストロークの manifold を獲得できると考えられる
 
 
 #### データセット
