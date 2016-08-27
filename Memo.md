@@ -9,7 +9,7 @@
 
 1. 輪郭線の抽出
 2. 輪郭線を崩す
-3. 色彩に風味 (scent) をつける
+3. 色彩に風味をつける
 4. アニメーション
 
 
@@ -56,7 +56,7 @@ Closed contour の特徴量抽出手法の一つ。
 [How Do Humans Sketch Objects? ACM Transactions on Graphics (Proc. SIGGRAPH 2012)
 Mathias Eitz, James Hays and Marc Alexa](http://cybertron.cg.tu-berlin.de/eitz/projects/classifysketch/)
 
-## 色彩
+## 色彩に風味をつける
 
 ### 水彩レンダリング
 
