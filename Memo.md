@@ -71,6 +71,6 @@ Mathias Eitz, James Hays and Marc Alexa](http://cybertron.cg.tu-berlin.de/eitz/p
 
 ### 自然な中割りを獲得する
 
-[Style-based Inverse Kinematics](http://grail.cs.washington.edu/projects/styleik/) - GPLVM によって表現されたキャラクターモーションを獲得する手法。
+[2004. Style-based inverse kinematics. GROCHOW, K., MARTIN, S. L., HERTZMANN, A., AND POPOVIĆ, Z. ACM Transactions on Graphics](http://grail.cs.washington.edu/projects/styleik/) - GPLVM によって表現されたキャラクターモーションを獲得する手法。
 
 モーションの PDF は生成できるので、そこからもっとも特徴的な（人間にとって印象的な）タイムステップを獲得する手法を考える
