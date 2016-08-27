@@ -60,12 +60,15 @@ Closed contour の特徴量抽出手法の一つ。
 
 [Learning a Manifold of Fonts. Neill D.F. Campbell and Jan Kautz, SIGGRAPH 2014](http://vecg.cs.ucl.ac.uk/Projects/projects_fonts/projects_fonts.html) - EFD と GPLVM による manifold を用いたフォント間の形状補間。
 
-#### [TODO] open shape の特徴量抽出方法を調べる
+#### [TODO] open shape の特徴量抽出手法を調べる
+
 
 ### ストロークのベクター形式のデータセット
 
 [How Do Humans Sketch Objects? ACM Transactions on Graphics (Proc. SIGGRAPH 2012)
 Mathias Eitz, James Hays and Marc Alexa](http://cybertron.cg.tu-berlin.de/eitz/projects/classifysketch/) - 素人による200カテゴリについてのスケッチのデータセット(20,000枚)。多クラスSVMによるカテゴリ判別の正解率は56%（人間の場合73%）。t-SNE による manifold 生成など。
+
+
 
 ## <a name="color-edit">4. 色彩の編集</a>
 
