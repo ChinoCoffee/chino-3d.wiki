@@ -44,7 +44,7 @@ Blender の [Freestyle](https://www.blender.org/manual/en/render/freestyle/index
 ### ストロークのクリーニング
 
 [Learning to Simplify: Fully Convolutional Networks for Rough Sketch Cleanup
-Edgar Simo-Serra*, Satoshi Iizuka*, Kazuma Sasaki, Hiroshi Ishikawa (* equal contribution)
+Edgar Simo-Serra\*, Satoshi Iizuka\*, Kazuma Sasaki, Hiroshi Ishikawa (* equal contribution)
 ACM Transactions on Graphics (SIGGRAPH), 2016](http://hi.cs.waseda.ac.jp/~esimo/ja/research/sketch/) - CNN によるラフスケッチの自動線画化。
 
 
