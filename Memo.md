@@ -1,11 +1,8 @@
 チノちゃんの NPR (Non-photorealistic rendering) なイラスト・アニメーションを 3D モデルから生成する手法を素人なりに検討する。
 
-## マンガ的誇張表現をどこまで求めるか
+イラストやアニメーションでは独自の誇張表現が使われることがある。現在のゴールは、人間が手描きで作成した絵とほとんど見分けがつかないくらいのクオリティ。
 
-3D で作成されたことが分からないくらいまで。人間が手描きで作成した絵だと判定されればプロジェクトの成功と見なす。
-
-
-## レンダリング用パイプラインの構築
+# レンダリング用パイプラインの構築
 
 1. 輪郭線の抽出
 2. 輪郭線を崩す
@@ -13,12 +10,12 @@
 4. アニメーション
 
 
-## 輪郭線の抽出
+## 1. 輪郭線の抽出
 
 Blender の FreeStyle 実装を参照する。必要なモジュールを Python で作成する。
 
 
-## 輪郭線を崩す
+## 2. 輪郭線を崩す
 
 ### 二次元の嘘をどう表現するか
 
@@ -56,7 +53,7 @@ Closed contour の特徴量抽出手法の一つ。
 [How Do Humans Sketch Objects? ACM Transactions on Graphics (Proc. SIGGRAPH 2012)
 Mathias Eitz, James Hays and Marc Alexa](http://cybertron.cg.tu-berlin.de/eitz/projects/classifysketch/)
 
-## 色彩に風味をつける
+## 3. 色彩に風味をつける
 
 ### 水彩レンダリング
 
@@ -66,7 +63,7 @@ Mathias Eitz, James Hays and Marc Alexa](http://cybertron.cg.tu-berlin.de/eitz/p
 
 [neural style](https://github.com/jcjohnson/neural-style)
 
-## アニメーション
+## 4. アニメーション
 
 当分先の話になるが VR などで表現されるキャラクターの構築に重要。
 
