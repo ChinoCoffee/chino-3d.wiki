@@ -7,7 +7,7 @@
 # レンダリングパイプラインの構築
 
 * [1. 輪郭線の抽出](#rp1)
-* [2. 輪郭線を崩す](#rp2)
+* [2. 輪郭線の編集](#rp2)
 * [3. 色彩の編集](#rp3)
 
 
@@ -16,7 +16,7 @@
 Blender の [Freestyle](https://www.blender.org/manual/en/render/freestyle/index.html) 実装を参照する。その他、必要なソフトウェアを [Python Scripting Mode](https://www.blender.org/manual/en/render/freestyle/python.html) で作成する。また法線データも（後のフェーズで利用するため）別に保存する。
 
 
-## <a name="rp2">2. 輪郭線を崩す</a>
+## <a name="rp2">2. 輪郭線の編集</a>
 
 ### 二次元の嘘をどうアルゴリズムとして表現するか
 
