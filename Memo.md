@@ -60,7 +60,7 @@ Closed contour の特徴量抽出手法の一つ。
 
 [Learning a Manifold of Fonts. Neill D.F. Campbell and Jan Kautz, SIGGRAPH 2014](http://vecg.cs.ucl.ac.uk/Projects/projects_fonts/projects_fonts.html) - EFD と GPLVM による manifold を用いたフォント間の形状補間。
 
-#### [TODO] open shape のパスの特徴量抽出方法を調べる
+#### [TODO] open shape の特徴量抽出方法を調べる
 
 ### ストロークのベクター形式のデータセット
 
