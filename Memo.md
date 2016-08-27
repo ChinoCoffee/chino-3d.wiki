@@ -6,7 +6,7 @@
 
 * [1. 輪郭線の抽出](#rp1)
 * [2. 輪郭線を崩す](#rp2)
-* [3. 色彩に風味をつける](#rp3)
+* [3. 色彩の編集](#rp3)
 
 
 ## <a name="rp1">1. 輪郭線の抽出</a>
@@ -59,7 +59,7 @@ Closed contour の特徴量抽出手法の一つ。
 [How Do Humans Sketch Objects? ACM Transactions on Graphics (Proc. SIGGRAPH 2012)
 Mathias Eitz, James Hays and Marc Alexa](http://cybertron.cg.tu-berlin.de/eitz/projects/classifysketch/) - 素人による200カテゴリについてのスケッチのデータセット(20,000枚)
 
-## <a name="rp3">3. 色彩に風味をつける</a>
+## <a name="rp3">3. 色彩の編集</a>
 
 ### 水彩レンダリング
 
