@@ -36,7 +36,12 @@ Blender の [Freestyle](https://www.blender.org/manual/en/render/freestyle/index
 
 #### NN 的アプローチ
 
-[sketch-rnn by hardmaru](https://github.com/hardmaru/sketch-rnn) - RNN + Mixture Density Networks による偽漢字の生成。人間の物理的制約や文化的コンテクストを内包したストロークを獲得できると考えられる
+[sketch-rnn by hardmaru](https://github.com/hardmaru/sketch-rnn) - RNN + Mixture Density Networks による偽漢字の生成。人間の物理的制約や文化的コンテクストを内包したストロークを獲得できるのではないか。
+
+[Learning to Simplify: Fully Convolutional Networks for Rough Sketch Cleanup
+Edgar Simo-Serra*, Satoshi Iizuka*, Kazuma Sasaki, Hiroshi Ishikawa (* equal contribution)
+ACM Transactions on Graphics (SIGGRAPH), 2016](http://hi.cs.waseda.ac.jp/~esimo/ja/research/sketch/) - CNN によるラフスケッチの自動線画化。
+
 
 ### 輪郭線の評価・特徴量抽出
 
