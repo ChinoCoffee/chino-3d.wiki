@@ -6,17 +6,21 @@
 
 # レンダリングパイプラインの構築
 
-* [1. 輪郭線の抽出](#rp1)
-* [2. 輪郭線の編集](#rp2)
-* [3. 色彩の編集](#rp3)
+* [1. キャラクター素体の作成とカメラ配置](#bare)
+* [2. 輪郭線の抽出](#contour-extract)
+* [3. 輪郭線の編集](#contour-edit)
+* [4. 色彩の編集](#color-edit)
 
+## <a name="bare">1. キャラクター素体の作成とカメラ配置</a>
 
-## <a name="rp1">1. 輪郭線の抽出</a>
+3Dキャラクターモデリングの種々の文献に従って作成・配置する。
+
+## <a name="contour-extract">2. 輪郭線の抽出</a>
 
 Blender の [Freestyle](https://www.blender.org/manual/en/render/freestyle/index.html) 実装を利用する。その他、必要なモジュールを [Python Scripting Mode](https://www.blender.org/manual/en/render/freestyle/python.html) で作成する。また法線データも（後のフェーズで利用するため）別に保存する。
 
 
-## <a name="rp2">2. 輪郭線の編集</a>
+## <a name="contour-edit">3. 輪郭線の編集</a>
 
 ### 二次元の嘘をどうアルゴリズムとして表現するか
 
@@ -62,7 +66,7 @@ Closed contour の特徴量抽出手法の一つ。
 [How Do Humans Sketch Objects? ACM Transactions on Graphics (Proc. SIGGRAPH 2012)
 Mathias Eitz, James Hays and Marc Alexa](http://cybertron.cg.tu-berlin.de/eitz/projects/classifysketch/) - 素人による200カテゴリについてのスケッチのデータセット(20,000枚)。多クラスSVMによるカテゴリ判別の正解率は56%（人間の場合73%）。t-SNE による manifold 生成など。
 
-## <a name="rp3">3. 色彩の編集</a>
+## <a name="color-edit">4. 色彩の編集</a>
 
 ### 水彩レンダリング
 
