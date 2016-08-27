@@ -12,7 +12,7 @@
 
 ## 1. 輪郭線の抽出
 
-Blender の FreeStyle 実装を参照する。必要なモジュールを Python で作成する。
+Blender の [Freestyle](https://www.blender.org/manual/en/render/freestyle/index.html) 実装を参照する。必要なモジュールを Python で作成する。
 
 
 ## 2. 輪郭線を崩す
