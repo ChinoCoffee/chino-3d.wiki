@@ -30,7 +30,7 @@ Blender の FreeStyle 実装を参照する。必要なモジュールを Python
 
 Closed contour (閉曲線?) の特徴抽出手法の一つ。
 
-[Learning a Manifold of Fonts](http://vecg.cs.ucl.ac.uk/Projects/projects_fonts/projects_fonts.html) - GPLVM による manifold を用いたフォント間の形状補間
+[Learning a Manifold of Fonts. Neill D.F. Campbell and Jan Kautz, SIGGRAPH 2014](http://vecg.cs.ucl.ac.uk/Projects/projects_fonts/projects_fonts.html) - GPLVM による manifold を用いたフォント間の形状補間
 
 ### ストロークのシミュレーション
 
