@@ -35,7 +35,7 @@ Blender の [Freestyle](https://www.blender.org/manual/en/render/freestyle/index
 
 3Dソフトウェアでレンダリングされた物体の輪郭線は手描きのイラストとは違う印象を与えることがある。イラストでのもっともらしい輪郭線はイラストレーターによってそれぞれ違い、個性が表現されていると言えるだろう。イラストでの輪郭線の美しさは、単なる三次元から二次元への投影図の正確さだけではない尺度（ゲシュタルト心理学や文化的コンテクストなど）によって評価されているのではないかと考える。
 
-このような線（ストローク）の個性を扱うのはかなり難しそうだが、いくつかヒントがあるかもしれない。たとえば以下のように3Dキャラクターは画面レイアウトに応じて目などの特徴的な部分が立体的にかなり歪められていることがある。
+このような線（ストローク）の個性をソフトウェアで取り扱うのはかなり難しそうだが、いくつかヒントがあるかもしれない。たとえば以下のように3Dキャラクターは画面レイアウトに応じて目などの特徴的な部分が立体的にかなり歪められていることがある。
 
 <blockquote class="twitter-tweet" data-conversation="none" data-lang="en"><p lang="ja" dir="ltr"><a href="https://twitter.com/kohta0130">@kohta0130</a> この動画がウケてるみたいだから、セミナーのとき一番会場が湧いた動画もアップしとこうかな。 <a href="https://t.co/3ZKXQozpDM">pic.twitter.com/3ZKXQozpDM</a></p>&mdash; 森江康太 Kohta Morie (@kohta0130) <a href="https://twitter.com/kohta0130/status/717555450799984640">April 6, 2016</a></blockquote>
 
