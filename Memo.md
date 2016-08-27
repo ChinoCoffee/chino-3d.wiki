@@ -65,7 +65,7 @@ Mathias Eitz, James Hays and Marc Alexa](http://cybertron.cg.tu-berlin.de/eitz/p
 
 [Art-directed Watercolor Rendered Animation, Montesdeoca, Santiago E.; Seah, Hock-Soon; Rall, Hans-Martin, NPAR’16 Proceedings of the Workshop on Non-Photorealistic Animation and Rendering](http://artineering.io/articles/Art-directed-Watercolor-Rendered-Animation/)
 
-### DNN を用いた手法
+### NN 的アプローチ
 
 [jcjohnson/neural-style](https://github.com/jcjohnson/neural-style) - Torch implementation of neural style algorithm
 
