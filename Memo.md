@@ -23,7 +23,7 @@
 キャラクターのポーズについては、現実世界では無理のあるものだったり印象的なものであることが多い。イラストを作成するにあたっては現実の人間よりも広めに可動域をとった方が良いかもしれない。
 
 
-#### Camera pose の推定
+#### 物体のポーズ推定
 
 [OpenCV: Real Time pose estimation of a textured object](http://docs.opencv.org/3.1.0/dc/d2c/tutorial_real_time_pose.html)
 
