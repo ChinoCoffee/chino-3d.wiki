@@ -7,7 +7,7 @@
 
 ### 背景
 
-昨今 Deep Learning ムーブメントなどにより [waifu2x](https://github.com/nagadomi/waifu2x) のように高品質なアップコンバーターが発表され活用されている。また [DCGANを使ってコンピュータにイラストを描かせる](https://nico-opendata.jp/ja/index.html)ような試みが行われている。さらに従来の写実的ではない 3D レンダリング手法 NPR (Non-photorealistic rendering) がオープンソースの3Dソフトウェアである Blender 等で扱えるようになり、[藤原佑介氏](https://sites.google.com/site/ghostbrain3dex/)は商用漫画で積極的に活用したり表現を研究されている。このようにコンピュータを濃く活用した、従来では考えられなかったアプローチのイラスト・マンガの作成方法の探求が行われている。
+昨今 Deep Learning ムーブメントにより [waifu2x](https://github.com/nagadomi/waifu2x) のように高品質なアップコンバーターが発表され活用されたり、[DCGANを使ってコンピュータにイラストを描かせる](https://nico-opendata.jp/ja/index.html)ような試みが行われている。さらに従来の写実的ではない 3D レンダリング手法 NPR (Non-photorealistic rendering) がオープンソースの3Dソフトウェアである Blender 等で扱えるようになり、[藤原佑介氏](https://sites.google.com/site/ghostbrain3dex/)は商用漫画で積極的に活用したり表現を研究されている。このようにコンピュータをより濃く活用した、従来では考えられなかったアプローチのイラスト・マンガの作成方法の探求が行われている。
 
 # レンダリングパイプラインの構築
 
@@ -19,6 +19,13 @@
 ## <a name="bare">1. キャラクター素体の作成とカメラ配置</a>
 
 3Dキャラクターモデリングの種々の文献に従って作成・配置する。
+
+キャラクターのポーズについては、現実世界では無理のあるものだったり印象的なものであることが多い。イラストを作成するにあたっては現実の人間よりもさらに広めに可動域をとった方が良いかもしれない。
+
+
+#### Camera pose の推定
+
+[OpenCV: Real Time pose estimation of a textured object](http://docs.opencv.org/3.1.0/dc/d2c/tutorial_real_time_pose.html)
 
 ## <a name="contour-extract">2. 輪郭線の抽出</a>
 
@@ -33,7 +40,7 @@ Blender の [Freestyle](https://www.blender.org/manual/en/render/freestyle/index
 
 人間が視覚から三次元物体を認知するプロセスは、両眼の視覚情報から三次元オブジェクトを推定する不良設定問題である。そのため人間は太陽光源が頭上に存在するという常識など、視覚情報だけでなく様々な情報を利用して物体を視ている [\[1\]](#ref1)。
 
-3Dソフトウェアでレンダリングされた物体の輪郭線は手描きのイラストとは違う印象を与えることがある。イラストでのもっともらしい輪郭線はイラストレーターによってそれぞれ違い、個性が表現されていると言えるだろう。イラストでの輪郭線の美しさは、単なる三次元から二次元への投影図の正確さだけではない尺度（ゲシュタルト心理学や文化的コンテクストなど）によって評価されているのではないかと考える。
+3Dソフトウェアでレンダリングされた物体の輪郭線は手描きのイラストとは違う印象を与えることがある。イラストにおけるもっともらしい輪郭線はイラストレーターによってそれぞれ異なり、個性が表現されていると言えるだろう。イラストの輪郭線の美しさは、単なる三次元から二次元への投影図の正確さだけではない尺度（ゲシュタルト心理学や文化的コンテクストなど）によって評価されるのではないかと考える。
 
 このような線（ストローク）の個性をソフトウェアで取り扱うのはかなり難しそうだが、いくつかヒントがあるかもしれない。たとえば以下のように3Dキャラクターは画面レイアウトに応じて目などの特徴的な部分が立体的にかなり歪められていることがある。
 
@@ -43,7 +50,6 @@ Blender の [Freestyle](https://www.blender.org/manual/en/render/freestyle/index
 
 正確な投影だとパーツが潰れてしまうような方向からの場合、審美的側面からパーツが潰れないよう歪めて描かれるのかもしれない（あるいは、そもそもそのような構図でイラストが描かれたりすることは無いのかもしれない）。
 
-また、キャラクターのとる体勢についても、現実世界とはすこし違う刺激的・印象的なものであることが多い。もしかすると、一段階戻って三次元的なモデルの編集も必要かもしれない（しかしどのようなパラメータが必要になるのか今のところ思いつかない）。
 
 
 ### ストロークのシミュレーション
@@ -54,7 +60,9 @@ Blender の [Freestyle](https://www.blender.org/manual/en/render/freestyle/index
 
 #### NN 的アプローチ
 
-[sketch-rnn by hardmaru](https://github.com/hardmaru/sketch-rnn) - RNN と Mixture Density Networks による偽漢字の生成。人間の物理的制約や文化的コンテクストを内包したストロークを獲得できるのではないか。
+[sketch-rnn by hardmaru](https://github.com/hardmaru/sketch-rnn) - RNN と Mixture Density Networks による偽漢字の生成。
+
+このアプローチを使えば、既存のベクター画像から人間の物理的制約や文化的コンテクストを内包したストロークを獲得できるのではないか。
 
 ### ストロークのクリーニング
 
@@ -101,9 +109,13 @@ VR などで表現されるキャラクターモーション生成において�
 
 ### 自然な中割りを獲得する
 
-[Style-based inverse kinematics. GROCHOW, K., MARTIN, S. L., HERTZMANN, A., AND POPOVIĆ, Z. ACM Transactions on Graphics 2004.](http://grail.cs.washington.edu/projects/styleik/) - GPLVM によって表現されたモーションを獲得する手法（[YouTube](https://www.youtube.com/watch?v=X5Z7ZJ39zAA)）。上の研究によりモーションの混合分布が生成できるので、そこからアニメ的に自然な時間表現の経路を考える。もしかしたら、あるフレームでは早く時間を進めたり遅くしたり、あるいはスキップするような Easing Function を機械学習で獲得し適用することで自然な感じに近づくのかもしれない。
+[Style-based inverse kinematics. GROCHOW, K., MARTIN, S. L., HERTZMANN, A., AND POPOVIĆ, Z. ACM Transactions on Graphics 2004.](http://grail.cs.washington.edu/projects/styleik/) - GPLVM によって表現されたモーションを獲得する手法（[YouTube](https://www.youtube.com/watch?v=X5Z7ZJ39zAA)）。
 
-[Shih-En Wei, Varun Ramakrishna, Takeo Kanade, Yaser Sheikh, "Convolutional Pose Machines", CVPR 2016.](http://pearl.vasc.ri.cmu.edu/cpm/) - CNN で写真から人体ポーズを推定する。マンガのような表現でもうまくポーズを推定できるかどうかは分からない。
+上の研究によりモーションの混合分布が生成できるので、そこからアニメ的に自然な時間表現の経路を考える。もしかしたら、あるフレームでは早く時間を進めたり遅くしたり、あるいはスキップするような Easing Function を機械学習で獲得し適用することで自然な感じに近づくのかもしれない。既存のアニメーションのキャラクターの動きの抽出は以下の研究が参考になるかもしれない。
+
+[Shih-En Wei, Varun Ramakrishna, Takeo Kanade, Yaser Sheikh, "Convolutional Pose Machines", CVPR 2016.](http://pearl.vasc.ri.cmu.edu/cpm/) - CNN で写真から人体ポーズを推定する。
+
+ただ、マンガのような表現でもうまくポーズを推定できるかどうかは分からない。
 
 
 # 参考文献
