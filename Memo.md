@@ -7,7 +7,7 @@
 
 ### 背景
 
-昨今 Deep Learning ムーブメントにより [waifu2x](https://github.com/nagadomi/waifu2x) のように高品質なアップコンバーターが発表され活用されたり、[DCGANを使ってコンピュータにイラストを描かせる](https://nico-opendata.jp/ja/index.html)ような試みが行われている。さらに従来の写実的ではない 3D レンダリング手法 NPR (Non-photorealistic rendering) がオープンソースの3Dソフトウェアである Blender 等で扱えるようになり、[藤原佑介氏](https://sites.google.com/site/ghostbrain3dex/)は商用漫画で積極的に活用したり表現を研究されている。このようにコンピュータをより濃く活用した、従来では考えられなかったアプローチのイラスト・マンガの作成方法の探求が行われている。
+昨今 Deep Learning ムーブメントにより [waifu2x](https://github.com/nagadomi/waifu2x) のように高品質なアップコンバーターが発表され活用されたり、[DCGANを使ってコンピュータにイラストを描かせる](https://nico-opendata.jp/ja/index.html)ような試みが行われている。また従来の写実的ではない 3D レンダリング手法 NPR (Non-photorealistic rendering) がオープンソースの3Dソフトウェアである Blender 等で扱えるようになり、[藤原佑介氏](https://sites.google.com/site/ghostbrain3dex/)は商用漫画で積極的に活用したり表現を研究されている。このようにコンピュータをより濃く活用した、従来では考えられなかったアプローチのイラスト・マンガの作成方法の探求が行われている。
 
 # 手順
 
