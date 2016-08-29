@@ -111,7 +111,7 @@ VR などで表現されるキャラクターモーション生成において�
 
 [Style-based inverse kinematics. GROCHOW, K., MARTIN, S. L., HERTZMANN, A., AND POPOVIĆ, Z. ACM Transactions on Graphics 2004.](http://grail.cs.washington.edu/projects/styleik/) - GPLVM によって表現されたモーションを獲得する手法（[YouTube](https://www.youtube.com/watch?v=X5Z7ZJ39zAA)）。
 
-上の研究によりモーションの混合分布が生成できるので、そこからアニメ的に自然な時間表現の経路を考える。もしかしたら、あるフレームでは早く時間を進めたり遅くしたり、あるいはスキップするような Easing Function を機械学習で獲得し適用することで自然な感じに近づくのかもしれない。既存のキャラクターの動きの抽出は以下の研究が参考になるかもしれない。
+上の研究によりモーションの混合分布が生成できるので、そこからアニメ的に自然な時間表現の経路を考える。もしかしたら、あるフレームでは早く時間を進めたり遅くしたり、あるいはスキップするような easing function を機械学習で獲得し適用することで自然な感じに近づくのかもしれない。既存のキャラクターの動きの抽出は以下の研究が参考になるかもしれない。
 
 [Shih-En Wei, Varun Ramakrishna, Takeo Kanade, Yaser Sheikh, "Convolutional Pose Machines", CVPR 2016.](http://pearl.vasc.ri.cmu.edu/cpm/) - CNN で写真から人体ポーズを推定する。
 
