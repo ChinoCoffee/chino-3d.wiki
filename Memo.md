@@ -70,7 +70,7 @@ Blender の [Freestyle](https://www.blender.org/manual/en/render/freestyle/index
 
 [Learning to Simplify: Fully Convolutional Networks for Rough Sketch Cleanup
 Edgar Simo-Serra\*, Satoshi Iizuka\*, Kazuma Sasaki, Hiroshi Ishikawa (* equal contribution)
-ACM Transactions on Graphics (SIGGRAPH), 2016](http://hi.cs.waseda.ac.jp/~esimo/ja/research/sketch/) - CNN によるラフスケッチの自動線画化。
+ACM Transactions on Graphics (SIGGRAPH), 2016](http://hi.cs.waseda.ac.jp/~esimo/ja/research/sketch/) - FCN によるラフスケッチの自動線画化。
 
 
 ### 輪郭線の評価・特徴量抽出
@@ -105,7 +105,7 @@ Mathias Eitz, James Hays and Marc Alexa](http://cybertron.cg.tu-berlin.de/eitz/p
 
 # アニメーション
 
-VR などで表現されるキャラクターモーション生成において重要。上記のようなレンダリングパイプラインが構築できれば、アニメーション実現も可能になるだろう。
+VR などで表現されるキャラクターモーション生成において重要。上記のようなレンダリングパイプラインが構築できれば、アニメーション表現も可能になるだろう。
 
 しかし、60FPS でレンダリングされたスムースなキャラクターモーションが必ずしも求められている表現手法とは限らない。アニメ的な時間表現の方が実際には自然に見える可能性もある。
 
@@ -118,6 +118,8 @@ VR などで表現されるキャラクターモーション生成において�
 [Shih-En Wei, Varun Ramakrishna, Takeo Kanade, Yaser Sheikh, "Convolutional Pose Machines", CVPR 2016.](http://pearl.vasc.ri.cmu.edu/cpm/) - CNN で写真から人体ポーズを推定する。
 
 ただ、マンガのような表現でうまくポーズを推定できるかどうかは分からない。
+
+自然な中割りを生成するには、easing function だけでなく、アグレッシブな輪郭線を変形操作も必要なのかもしれない。
 
 
 # 参考文献
