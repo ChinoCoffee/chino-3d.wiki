@@ -9,7 +9,7 @@
 
 昨今 Deep Learning ムーブメントにより [waifu2x](https://github.com/nagadomi/waifu2x) のように高品質なアップコンバーターが発表され活用されたり、[DCGANを使ってコンピュータにイラストを描かせる](https://nico-opendata.jp/ja/index.html)ような試みが行われている。さらに従来の写実的ではない 3D レンダリング手法 NPR (Non-photorealistic rendering) がオープンソースの3Dソフトウェアである Blender 等で扱えるようになり、[藤原佑介氏](https://sites.google.com/site/ghostbrain3dex/)は商用漫画で積極的に活用したり表現を研究されている。このようにコンピュータをより濃く活用した、従来では考えられなかったアプローチのイラスト・マンガの作成方法の探求が行われている。
 
-# レンダリングパイプラインの構築
+# 手順
 
 * [1. キャラクター素体の作成とカメラ配置](#bare)
 * [2. 輪郭線の抽出](#contour-extract)
@@ -115,7 +115,7 @@ VR などで表現されるキャラクターモーション生成において�
 
 [Shih-En Wei, Varun Ramakrishna, Takeo Kanade, Yaser Sheikh, "Convolutional Pose Machines", CVPR 2016.](http://pearl.vasc.ri.cmu.edu/cpm/) - CNN で写真から人体ポーズを推定する。
 
-ただ、マンガのような表現でもうまくポーズを推定できるかどうかは分からない。
+ただ、マンガのような表現でうまくポーズを推定できるかどうかは分からない。
 
 
 # 参考文献
