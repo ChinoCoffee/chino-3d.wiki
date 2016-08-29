@@ -44,8 +44,7 @@ Blender の [Freestyle](https://www.blender.org/manual/en/render/freestyle/index
 
 このような線（ストローク）の個性をソフトウェアで取り扱うのはかなり難しそうだが、いくつかヒントがあるかもしれない。たとえば以下のように3Dキャラクターは画面レイアウトに応じて目などの特徴的な部分が立体的にかなり歪められていることがある。
 
-<blockquote class="twitter-tweet" data-conversation="none" data-lang="en"><p lang="ja" dir="ltr"><a href="https://twitter.com/kohta0130">@kohta0130</a> この動画がウケてるみたいだから、セミナーのとき一番会場が湧いた動画もアップしとこうかな。 <a href="https://t.co/3ZKXQozpDM">pic.twitter.com/3ZKXQozpDM</a></p>&mdash; 森江康太 Kohta Morie (@kohta0130) <a href="https://twitter.com/kohta0130/status/717555450799984640">April 6, 2016</a></blockquote>
-
+<blockquote class="twitter-tweet" data-lang="en"><p lang="ja" dir="ltr"><a href="https://twitter.com/kohta0130">@kohta0130</a> 質問がたくさん来たので、こういうことです。顔を変形させなかったら、顎下のシルエットラインの影響で太って見えたり、受け口っぽく見えるんですよね。 <a href="https://t.co/p26F4zJlCb">pic.twitter.com/p26F4zJlCb</a></p>&mdash; 森江康太 Kohta Morie (@kohta0130) <a href="https://twitter.com/kohta0130/status/717962037008044032">April 7, 2016</a></blockquote>
 <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 正確な投影だとパーツが潰れてしまうような方向からの場合、審美的側面からパーツが潰れないよう歪めて描かれるのかもしれない（あるいは、そもそもそのような構図でイラストが描かれたりすることは無いのかもしれない）。
