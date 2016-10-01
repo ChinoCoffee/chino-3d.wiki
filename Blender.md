@@ -54,6 +54,13 @@ Blender の Python console でライブラリがインポートできれば成�
 
 
 
+## Freestyle
+
+
+
+stub
+
+
 ## Open Sound Control で Blender と通信する
 
 
