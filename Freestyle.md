@@ -10,7 +10,7 @@
 
 ## Blender API
 
-Python API のドキュメントは以下に存在する。
+Python API のドキュメント。
 
 * [Blender 2.78.0 0b13b7a - API documentation » Freestyle Module (freestyle)](https://www.blender.org/api/blender_python_api_2_78_release/freestyle.html)
 
