@@ -24,7 +24,7 @@ Freestyle のコードは C++ と Python 用のコードに分かれている。
 ```
 
 
-2) /blender.app/Contents/Resources/2.78/scripts/freestyle/   (Python)
+2) `/blender.app/Contents/Resources/2.78/scripts/freestyle/`   (Python)
 
 
 主に上記の C++ 拡張を利用した Python API や、Blender UI 用のパラメータエディタが存在する。
