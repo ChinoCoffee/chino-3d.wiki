@@ -52,17 +52,3 @@ Successfully installed scikit-learn-0.18 scipy-0.18.1
 
 Blender の Python console でライブラリがインポートできれば成功です。
 
-
-
-## Freestyle
-
-
-
-stub
-
-
-## Open Sound Control で Blender と通信する
-
-
-stub
-
