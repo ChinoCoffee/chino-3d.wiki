@@ -1,5 +1,6 @@
+うにっこの Freestyle の個人的なメモです。ファイルパス等は Mac OS X 版 Blender 2.78 を参考にしています。
 
-*現在更新中です。ファイルパスはいまのところ Mac OS X 版 Blender 2.78 を参考にしています。記事の内容は不正確な場合があります。*
+*現在更新中です。記事の内容は不正確な場合があります。*
 
 ### 論文
 
@@ -16,7 +17,9 @@ Freestyle の Python API のドキュメントは以下に存在する。
 
 #### mathutils
 
+Freestyle では Blender Python API 向け（違うかも）の `mathutils` というモジュールが利用されている。このモジュールには `Color`, `Euler`, `Matrix`, `Quaternion`, `Vector` というクラスが定義されている。
 
+* [Blender 2.78.0 0b13b7a - API documentation » Math Types & Utilities (mathutils)](https://www.blender.org/api/blender_python_api_2_78_release/mathutils.html)
 
 
 #### Freestyle
@@ -43,7 +46,7 @@ Freestyle のコードは主に C++ と Python 用のコードに分かれてい
 2) `/blender.app/Contents/Resources/2.78/scripts/freestyle/`   (Python)
 
 
-主に上記の C++ 拡張を利用した Python API や、Blender UI 用のパラメータエディタが存在する。
+主に上記の C++ 拡張の Python wrapper API と、Blender UI 用のパラメータエディタが用意されている。
 
 
 ```
