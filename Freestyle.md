@@ -1,6 +1,6 @@
 ## Freestyle Memo
 
-更新中です... 記事の内容は不正確な場合があります。
+*現在更新中です。ファイルパスはいまのところ Mac OS X 版 Blender 2.78 を参考にしています。記事の内容は不正確な場合があります。*
 
 ### 論文
 
@@ -60,7 +60,7 @@ Freestyle のコードは主に C++ と Python 用のコードに分かれてい
 また、これらとは別に Freestyle に関係するプログラムとして SVG 出力用のアドオンである `render_freestyle_svg.py` が以下のディレクトリに存在する。
 
 
-* /blender.app/Contents/Resources/2.78/scripts/addons/render_freestyle_svg.py
+* `/blender.app/Contents/Resources/2.78/scripts/addons/render_freestyle_svg.py`
 
 
 Python のスクリプト自体は [type hints](https://www.python.org/dev/peps/pep-0484/) を利用していたりと、Python 3 の比較的新しい機能が使われているようである。
