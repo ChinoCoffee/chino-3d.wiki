@@ -27,7 +27,7 @@ stub
 
 ### mathutils
 
-Freestyle では Blender Python API 向け（違うかも）の `mathutils` というモジュールが利用されている。
+Freestyle では Blender Python API 向けの `mathutils` というモジュールが利用されている。
 
 このモジュールには `Color`, `Euler`, `Matrix`, `Quaternion`, `Vector` というクラスが定義されている（内部は C で実装されている）。
 
