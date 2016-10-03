@@ -9,7 +9,7 @@ stub
 ### コードガイド
 
 
-Freestyle のコードは C++ と Python 用のコードに分かれている。
+Freestyle のコードは主に C++ と Python 用のコードに分かれているようだ。
 
 
 1) [git repository /freestyle](https://git.blender.org/gitweb/gitweb.cgi/blender.git/tree/HEAD:/source/blender/freestyle)  (C++ extension)
