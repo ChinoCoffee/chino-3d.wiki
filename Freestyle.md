@@ -76,7 +76,9 @@ Python のスクリプト自体は [type hints](https://www.python.org/dev/peps/
 
 #### 3) `parameter_editor.py`
 
-Blender UI 用のパラメータエディタを提供する Python スクリプト。`/blender.app/Contents/Resources/2.78/scripts/freestyle/` にある。
+`/blender.app/Contents/Resources/2.78/scripts/freestyle/`
+
+Blender UI 用のパラメータエディタを提供する Python スクリプト。
 
 #### 4) `render_freestyle_svg.py`
 
