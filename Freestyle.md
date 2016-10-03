@@ -2,13 +2,19 @@
 
 *現在更新中です。記事の内容は不正確な場合があります。*
 
+
+
 ## 論文
 
 stub
 
+## Blender manual
+
+* [Freestyle — Blender Manual](https://www.blender.org/manual/render/freestyle/index.html)
+
 ## Blender API
 
-Freestyle の Python API のドキュメントは以下に存在する。
+Python API のドキュメントは以下に存在する。
 
 * [Blender 2.78.0 0b13b7a - API documentation » Freestyle Module (freestyle)](https://www.blender.org/api/blender_python_api_2_78_release/freestyle.html)
 
