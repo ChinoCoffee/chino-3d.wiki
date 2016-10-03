@@ -37,7 +37,7 @@ Successfully installed pip-8.1.2 setuptools-28.1.0 wheel-0.29.0
 
 ## scipy, scikit-learn のインストール
 
-Blender python にはすでに [numpy](http://www.numpy.org/) がインストールされています。pip を使いいろいろなライブラリをインストールしてみましょう。
+Blender python にはすでに [numpy](http://www.numpy.org/) がインストールされています。pip を使い、いろいろなライブラリをインストールしてみましょう。
 
 ```sh
 $ ~/blender/blender.app/Contents/Resources/2.78/python/bin/pip3.5 install scipy scikit-learn
