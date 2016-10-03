@@ -6,7 +6,7 @@ Blender 内部で使用されている python は Mac 版だと `/blender.app/Co
 
 pip をインストールする場合は Blender が一度起動されている必要があるようです。私の環境の場合、一度も起動しないまま pip のインストールを行い Blender を起動すると `Blender is damaged and can't be opened` というエラーが発生します。おそらく md5 などのハッシュ値を初回起動時にチェックしているのではないかと推測しています。
 
-blender が `~/blender/` にインストールされている場合は、以下のように pip をインストールします。
+Blender が `~/blender/` にインストールされている場合は、以下のように pip をインストールします。
 
 ```sh
 $ mkdir ~/blender/misc/
