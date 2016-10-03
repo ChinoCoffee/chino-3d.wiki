@@ -27,6 +27,8 @@ Freestyle では Blender Python API 向け（違うかも）の `mathutils` と�
 
 Freestyle のコードは主に内部処理を担当する C++ とラッパー用 Python 用のコード、そして addon に分かれている。
 
+Python のスクリプト自体は [type hints](https://www.python.org/dev/peps/pep-0484/) を利用していたりと、Python 3 の比較的新しい機能が使われているようである。
+
 
 #### 1) [git repository /freestyle](https://git.blender.org/gitweb/gitweb.cgi/blender.git/tree/HEAD:/source/blender/freestyle)  (C++ extension)
 
@@ -66,7 +68,3 @@ Freestyle のコードは主に内部処理を担当する C++ とラッパー�
 #### 3) `/blender.app/Contents/Resources/2.78/scripts/addons/render_freestyle_svg.py`
 
 これは Freestyle から SVG を出力する Python のアドオンである。
-
-
-Python のスクリプト自体は [type hints](https://www.python.org/dev/peps/pep-0484/) を利用していたりと、Python 3 の比較的新しい機能が使われているようである。
-
