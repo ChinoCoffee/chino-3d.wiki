@@ -39,7 +39,9 @@ Python のスクリプト自体は [type hints](https://www.python.org/dev/peps/
 
 #### 2) Python wrapper API
 
-上記の C++ 拡張の Python wrapper API。`/blender.app/Contents/Resources/2.78/scripts/freestyle/` にある。
+上記の C++ 拡張の Python wrapper API。
+
+`/blender.app/Contents/Resources/2.78/scripts/freestyle/` に存在する。
 
 ```
 │       ├── freestyle
