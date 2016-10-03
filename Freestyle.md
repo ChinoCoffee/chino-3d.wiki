@@ -17,7 +17,9 @@ Freestyle の Python API のドキュメントは以下に存在する。
 
 ### mathutils
 
-Freestyle では Blender Python API 向け（違うかも）の `mathutils` というモジュールが利用されている。このモジュールには `Color`, `Euler`, `Matrix`, `Quaternion`, `Vector` というクラスが定義されている。
+Freestyle では Blender Python API 向け（違うかも）の `mathutils` というモジュールが利用されている。
+
+このモジュールには `Color`, `Euler`, `Matrix`, `Quaternion`, `Vector` というクラスが定義されている。
 
 * [Blender 2.78.0 0b13b7a - API documentation » Math Types & Utilities (mathutils)](https://www.blender.org/api/blender_python_api_2_78_release/mathutils.html)
 
@@ -25,21 +27,19 @@ Freestyle では Blender Python API 向け（違うかも）の `mathutils` と�
 ### Freestyle
 
 
-Freestyle のコードは主に内部処理を担当する C++ とラッパー用 Python 用のコード、そして addon に分かれている。
+Freestyle のコードは主に内部処理を担当する C++ とラッパー用 Python 用のコードに分かれる。
 
 Python のスクリプト自体は [type hints](https://www.python.org/dev/peps/pep-0484/) を利用していたりと、Python 3 の比較的新しい機能が使われているようである。
 
 
 #### 1) [git repository /freestyle](https://git.blender.org/gitweb/gitweb.cgi/blender.git/tree/HEAD:/source/blender/freestyle)  (C++ extension)
 
-これは C++ 拡張としてコンパイルされ Blender 環境で _freestyle モジュールとして提供されている。
+これは C++ 拡張としてコンパイルされ Blender 環境で `_freestyle` モジュールとして提供されている。
 
 
-#### 2) `/blender.app/Contents/Resources/2.78/scripts/freestyle/` (Python)
+#### 2) Python wrapper API
 
-
-主に上記の C++ 拡張の Python wrapper API と、Blender UI 用のパラメータエディタが用意されている。
-
+上記の C++ 拡張の Python wrapper API。`/blender.app/Contents/Resources/2.78/scripts/freestyle/` にある。
 
 ```
 │       ├── freestyle
@@ -62,9 +62,22 @@ Python のスクリプト自体は [type hints](https://www.python.org/dev/peps/
 
 ```python
 >>> dir(freestyle)
-['__builtins__', '__cached__', '__doc__', '__file__', '__loader__', '__name__', '__package__', '__path__', '__spec__', 'chainingiterators', 'functions', 'predicates', 'shaders', 'types', 'utils']
+['__builtins__',
+ ...
+ 'chainingiterators',
+ 'functions',
+ 'predicates',
+ 'shaders',
+ 'types',
+ 'utils']
 ```
 
-#### 3) `/blender.app/Contents/Resources/2.78/scripts/addons/render_freestyle_svg.py`
+#### 3) `parameter_editor.py`
 
-これは Freestyle から SVG を出力する Python のアドオンである。
+Blender UI 用のパラメータエディタを提供する Python スクリプト。`/blender.app/Contents/Resources/2.78/scripts/freestyle/` にある。
+
+#### 4) `render_freestyle_svg.py`
+
+`/blender.app/Contents/Resources/2.78/scripts/addons/render_freestyle_svg.py`
+
+Freestyle から SVG を出力する Python のアドオンである。
