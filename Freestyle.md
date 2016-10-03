@@ -76,7 +76,7 @@ Python のスクリプト自体は [type hints](https://www.python.org/dev/peps/
 
 #### 3) `parameter_editor.py`
 
-`/blender.app/Contents/Resources/2.78/scripts/freestyle/`
+`/blender.app/Contents/Resources/2.78/scripts/freestyle/modules/parameter_editor.py`
 
 Blender UI 用のパラメータエディタを提供する Python スクリプト。
 
