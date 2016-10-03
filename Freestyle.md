@@ -27,7 +27,7 @@ Freestyle では Blender Python API 向け（違うかも）の `mathutils` と�
 ### Freestyle
 
 
-Freestyle のコードは主に内部処理を担当する C++ と Python wrapper API に分かれる。
+Freestyle のコードは主に内部処理を担当する C++ と Python API に分かれる。
 
 Python のスクリプト自体は [type hints](https://www.python.org/dev/peps/pep-0484/) を利用していたりと、Python 3 の比較的新しい機能が使われているようである。
 
@@ -39,7 +39,7 @@ Python のスクリプト自体は [type hints](https://www.python.org/dev/peps/
 
 #### 2) Python wrapper API
 
-上記の C++ 拡張の Python wrapper API。
+上記の C++ 拡張の Python wrapper や `style modules` を作成する際に利用する `Operator` が定義されている。
 
 `/blender.app/Contents/Resources/2.78/scripts/freestyle/` に存在する。
 
