@@ -1,4 +1,3 @@
-## Freestyle Memo
 
 *現在更新中です。ファイルパスはいまのところ Mac OS X 版 Blender 2.78 を参考にしています。記事の内容は不正確な場合があります。*
 
@@ -6,13 +5,30 @@
 
 stub
 
+### Blender API
+
+Freestyle の Python API のドキュメントは以下に存在する。
+
+* [Blender 2.78.0 0b13b7a - API documentation » Freestyle Module (freestyle)](https://www.blender.org/api/blender_python_api_2_78_release/freestyle.html)
+
+
 ### コードガイド
 
+#### mathutils
 
-Freestyle のコードは主に C++ と Python 用のコードに分かれているようである。
 
 
-1) [git repository /freestyle](https://git.blender.org/gitweb/gitweb.cgi/blender.git/tree/HEAD:/source/blender/freestyle)  (C++ extension)
+
+#### Freestyle
+
+
+Freestyle のコードは主に C++ と Python 用のコードに分かれている模様。
+
+
+1) [git repository /freestyle]
+
+
+(https://git.blender.org/gitweb/gitweb.cgi/blender.git/tree/HEAD:/source/blender/freestyle)  (C++ extension)
 
 これは C++ 拡張としてコンパイルされ Blender 環境で _freestyle モジュールとして提供されている。
 
