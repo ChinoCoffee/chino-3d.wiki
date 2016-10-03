@@ -19,7 +19,7 @@ Freestyle の Python API のドキュメントは以下に存在する。
 
 Freestyle では Blender Python API 向け（違うかも）の `mathutils` というモジュールが利用されている。
 
-このモジュールには `Color`, `Euler`, `Matrix`, `Quaternion`, `Vector` というクラスが定義されている。
+このモジュールには `Color`, `Euler`, `Matrix`, `Quaternion`, `Vector` というクラスが定義されている（内部は C で実装されている）。
 
 * [Blender 2.78.0 0b13b7a - API documentation » Math Types & Utilities (mathutils)](https://www.blender.org/api/blender_python_api_2_78_release/mathutils.html)
 
