@@ -138,7 +138,7 @@ feature edge のこと。辺のため２つの頂点 (vertex) で構築される
 
 #### ViewEdge
 
-`/freestyle/intern/python/Interface1D/BPy_ViewEdge.h`
+[`/freestyle/intern/python/Interface1D/BPy_ViewEdge.h`](https://git.blender.org/gitweb/gitweb.cgi/blender.git/blob/HEAD:/source/blender/freestyle/intern/python/Interface1D/BPy_ViewEdge.h)
 
 [TODO] おそらく fedge がつながったものが view edge を構成するのだと思うけど、よくわからないので調べる
 
