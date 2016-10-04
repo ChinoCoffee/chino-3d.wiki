@@ -19,17 +19,16 @@ Python API のドキュメント。
 
 ## 論文
 
-stub
+* ["Programmable rendering of line drawing from 3D scenes" Stéphane Grabli, Emmanuel Turquin, Frédo Durand, François Sillion
+ACM Transaction on Graphics, Volume 29, Issue 2, Article 18 - March 2010](http://sgrabli.net/research/linedrawing-tog2010-final.pdf)
 
-
-
-## コードガイド
+## コード
 
 ### mathutils
 
 Freestyle では Blender Python API 向けの `mathutils` というモジュールが利用されている。
 
-このモジュールには `Color`, `Euler`, `Matrix`, `Quaternion`, `Vector` というクラスが定義されている（内部は C で実装されている）。
+このモジュールには `Color`, `Euler`, `Matrix`, `Quaternion`, `Vector` というクラスが定義されている（内部は C 実装）。
 
 * [Blender 2.78.0 0b13b7a - API documentation » Math Types & Utilities (mathutils)](https://www.blender.org/api/blender_python_api_2_78_release/mathutils.html)
 
@@ -95,3 +94,99 @@ Blender UI 用のパラメータエディタを提供する Python スクリプ�
 `/blender.app/Contents/Resources/2.78/scripts/addons/render_freestyle_svg.py`
 
 Freestyle から SVG を出力する Python のアドオンである。
+
+## Misc
+
+### Interface0D, Interface1D
+
+論文でもあるように Freestyle では 0D (pixel, vertex) と 1D (edge, stroke) のように区別され、それぞれの演算 (Operators) が用意されている。
+
+
+### Unary と Binary
+
+stub
+
+
+
+### Python objects
+
+Python 用のオブジェクトは `types` モジュールに含まれており、以下のように docstring 等が用意されている。
+
+
+```python
+>>> from freestyle.types import FEdge
+>>> help(FEdge)
+Help on class FEdge in module builtins:
+
+class FEdge(Interface1D)
+ |  Class hierarchy: :class:`Interface1D` > :class:`FEdge`
+ |
+ |  Base Class for feature edges.  This FEdge can represent a silhouette,
+ |  a crease, a ridge/valley, a border or a suggestive contour.  For
+ |  silhouettes, the FEdge is oriented so that the visible face lies on
+```
+
+
+#### FEdge (fedge)
+
+[`/freestyle/intern/python/Interface1D/BPy_FEdge.h`](https://git.blender.org/gitweb/gitweb.cgi/blender.git/blob/HEAD:/source/blender/freestyle/intern/python/Interface1D/BPy_FEdge.h)
+
+feature edge のこと。辺のため２つの頂点 (vertex) で構築される。
+
+立体 (shape) には様々な辺 (edge) が含まれているが、NPR で用いられるのはそのうちの一部だけである。代表的なものに `silhouette`, `border`, `crease`, `ridge`, `valley`, `suggestive contour` がある。Freestyle で使用される線は [`Nature.h`](https://git.blender.org/gitweb/gitweb.cgi/blender.git/blob/HEAD:/source/blender/freestyle/intern/winged_edge/Nature.h) で定義されており、この他にも `MATERIAL_BOUNDARY` やユーザで辺を直接指定できる `EDGE_MARK` も定義されているようである。
+
+
+#### ViewEdge
+
+`/freestyle/intern/python/Interface1D/BPy_ViewEdge.h`
+
+[TODO] おそらく fedge がつながったものが view edge を構成するのだと思うけど、よくわからないので調べる
+
+以下のように fedge から view edge にアクセスすることができる。
+
+
+`/freestyle/utils.py`
+
+```python
+def get_object_name(stroke):
+    """Returns the name of the object that this stroke is drawn on."""
+    fedge = stroke[0].fedge
+    if fedge is None:
+        return None
+    return fedge.viewedge.viewshape.name
+```
+
+
+#### Stroke
+
+`/freestyle/intern/stroke/Stroke.h`
+`/freestyle/intern/python/BPy_StrokeAttribute.h`
+
+ストローク。
+
+以下のようにストロークの素材 `MediumType` がいくつか定義されているようである。
+
+```C
+	/*! The different blending modes available to similate the interaction media-medium. */
+	typedef enum {
+		DRY_MEDIUM,     /*!< To simulate a dry medium such as Pencil or Charcoal.*/
+		HUMID_MEDIUM,   /*!< To simulate ink painting (color substraction blending).*/
+		OPAQUE_MEDIUM,  /*!< To simulate an opaque medium (oil, spray...).*/
+	} MediumType;
+```
+
+[TODO]
+
+
+
+#### ViewShape
+
+`/freestyle/intern/python/BPy_ViewShape.h`
+
+[TODO] viewshape は freestyle へ入力された立体 (shape) みたい、詳しくは調べてみる
+
+
+
+## 参考文献
+
+* [Blender NPR – Dedicated to Non-Photorealistic and Expressive Rendering](http://blendernpr.org/)
