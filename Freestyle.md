@@ -98,6 +98,8 @@ Blender の本家リポジトリ以外に GitHub にもリポジトリがある�
 
 * [folkertdev/freestyle-svg-exporter](https://github.com/folkertdev/freestyle-svg-exporter)
 
+SVG レンダリング用に `SVGPathShader` と `SVGFillBuilder` というクラスが用意されている。
+
 
 ## Misc
 
