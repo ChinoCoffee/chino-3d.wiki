@@ -104,7 +104,7 @@ Freestyle から SVG を出力する Python のアドオンである。
 
 ### Interface0D, Interface1D
 
-論文でもあるように Freestyle では操作される対象が 0D (pixel, vertex) と 1D (edge, stroke) と区別されており、それぞれについて演算 (Operators) が用意されている。
+Freestyle では操作される対象が 0D (pixel, vertex) と 1D (edge, stroke) と区別されており、それぞれについて演算 (Operators) が用意されている。
 
 
 ### Unary と Binary
