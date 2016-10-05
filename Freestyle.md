@@ -40,7 +40,7 @@ Python のスクリプト自体は [type hints](https://www.python.org/dev/peps/
 
 #### 1) [git repository /freestyle](https://git.blender.org/gitweb/gitweb.cgi/blender.git/tree/HEAD:/source/blender/freestyle) 
 
-これは Freestyle 本体である。Python からは C 拡張として Blender 環境で `_freestyle` モジュールとしてアクセスできる。
+これは Freestyle 本体である。Python からは C 拡張として Blender 環境から `_freestyle` モジュールとしてアクセスできる。
 
 C 拡張のオブジェクトは Python API の [`freestyle.types` の docs](https://www.blender.org/api/blender_python_api_2_78_release/freestyle.types.html#module-freestyle.types) が詳しい。
 
@@ -108,7 +108,7 @@ Freestyle では操作される対象が 0D (pixel, vertex) と 1D (edge, stroke
 
 ### Unary と Binary
 
-Unary function は１つの入力で定義される関数。たとえば `++a` とか `-b` など。一方 Binary function は２つの入力で定義される関数。Freestyle だと２つの stroke を比較する関数などが用意されているようである。
+Unary function は１つの入力で定義される関数。たとえば `++a` や `-b` など。一方 Binary function は２つの入力で定義される関数。Freestyle だと２つの stroke を比較する関数などが用意されているようである。
 
 
 
