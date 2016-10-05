@@ -21,7 +21,7 @@ Freestyle の個人的なメモです。ファイルパス等は Mac OS X 版 Bl
 
 * Non-Photorealistic Rendering (NPR) については15年以上前で古いがこちらがまとまっている - [SIGGRAPH 99 Full Day Course: Non-Photorealistic Rendering](http://www.mrl.nyu.edu/publications/npr-course1999/)
 
-## コード
+## コード配置
 
 ### mathutils
 
