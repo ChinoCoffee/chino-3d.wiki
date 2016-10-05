@@ -95,6 +95,8 @@ Blender UI 用のパラメータエディタを提供する Python スクリプ�
 
 Freestyle から SVG を出力する Python のアドオンである。
 
+* [Blender 2.71.0 5c2d7f7 - API documentation » Addon Tutorial](https://www.blender.org/api/blender_python_api_2_71_release/info_tutorial_addon.html)
+
 ## Misc
 
 ### Interface0D, Interface1D
@@ -159,8 +161,7 @@ def get_object_name(stroke):
 
 #### Stroke
 
-`/freestyle/intern/stroke/Stroke.h`
-`/freestyle/intern/python/BPy_StrokeAttribute.h`
+[`/freestyle/intern/stroke/Stroke.h`](https://git.blender.org/gitweb/gitweb.cgi/blender.git/blob/HEAD:/source/blender/freestyle/intern/stroke/Stroke.h)
 
 ストローク。
 
@@ -175,15 +176,15 @@ def get_object_name(stroke):
 	} MediumType;
 ```
 
-[TODO]
-
+stub
 
 
 #### ViewShape
 
-`/freestyle/intern/python/BPy_ViewShape.h`
+[`/freestyle/intern/python/BPy_ViewShape.h`](https://git.blender.org/gitweb/gitweb.cgi/blender.git/blob/HEAD:/source/blender/freestyle/intern/python/BPy_ViewShape.cpp)
 
 [TODO] viewshape は freestyle へ入力された立体 (shape) みたい、詳しくは調べてみる
+
 
 
 
