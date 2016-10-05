@@ -142,7 +142,7 @@ feature edge のこと。辺のため２つの頂点 (vertex) で構築される
 
 [`/freestyle/intern/python/Interface1D/BPy_ViewEdge.h`](https://git.blender.org/gitweb/gitweb.cgi/blender.git/blob/HEAD:/source/blender/freestyle/intern/python/Interface1D/BPy_ViewEdge.h)
 
-[TODO] おそらく fedge がつながったものが view edge を構成するのだと思うけど、よくわからないので調べる
+> [TODO] おそらく fedge がつながったものが view edge を構成するのだと思うけど、よくわからないので調べる
 
 以下のように fedge から view edge にアクセスすることができる。
 
@@ -183,7 +183,7 @@ stub
 
 [`/freestyle/intern/python/BPy_ViewShape.h`](https://git.blender.org/gitweb/gitweb.cgi/blender.git/blob/HEAD:/source/blender/freestyle/intern/python/BPy_ViewShape.cpp)
 
-[TODO] viewshape は freestyle へ入力された立体 (shape) みたい、詳しくは調べてみる
+> [TODO] viewshape は freestyle へ入力された立体 (shape) みたいだけど... 詳しくは調べてみる
 
 
 
