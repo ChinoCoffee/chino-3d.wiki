@@ -21,7 +21,7 @@
 
 ## コード
 
-上記の Python API の [`freestyle.types`](https://www.blender.org/api/blender_python_api_2_78_release/freestyle.types.html#module-freestyle.types) を参照すると良い。
+Python API の [`freestyle.types`](https://www.blender.org/api/blender_python_api_2_78_release/freestyle.types.html#module-freestyle.types) を参照する。
 
 ### mathutils
 
