@@ -22,6 +22,8 @@ ACM Transaction on Graphics, Volume 29, Issue 2, Article 18 - March 2010](http:/
 
 ## コード
 
+上記の Python API の `freestyle.types` を参照すると良い
+
 ### mathutils
 
 Freestyle では Blender Python API 向けの `mathutils` というモジュールが利用されている。
@@ -81,13 +83,9 @@ Python のスクリプト自体は [type hints](https://www.python.org/dev/peps/
  'utils']
 ```
 
-#### 3) `parameter_editor.py`
+`parameter_editor.py` は Blender UI 用のパラメータエディタを提供する Python スクリプト。
 
-`/blender.app/Contents/Resources/2.78/scripts/freestyle/modules/parameter_editor.py`
-
-Blender UI 用のパラメータエディタを提供する Python スクリプト。
-
-#### 4) `render_freestyle_svg.py`
+#### 3) render_freestyle_svg.py
 
 `/blender.app/Contents/Resources/2.78/scripts/addons/render_freestyle_svg.py`
 
@@ -130,7 +128,7 @@ class FEdge(Interface1D)
 ```
 
 
-#### FEdge (fedge)
+#### [FEdge (fedge)](https://www.blender.org/api/blender_python_api_2_78_release/freestyle.types.html#freestyle.types.FEdge)
 
 [`/freestyle/intern/python/Interface1D/BPy_FEdge.h`](https://git.blender.org/gitweb/gitweb.cgi/blender.git/blob/HEAD:/source/blender/freestyle/intern/python/Interface1D/BPy_FEdge.h)
 
@@ -139,7 +137,7 @@ feature edge のこと。辺のため２つの頂点 (vertex) で構築される
 立体 (shape) には様々な辺 (edge) が含まれているが、NPR で用いられるのはそのうちの一部だけである。代表的なものに `silhouette`, `border`, `crease`, `ridge`, `valley`, `suggestive contour` がある。Freestyle で使用される線は [`Nature.h`](https://git.blender.org/gitweb/gitweb.cgi/blender.git/blob/HEAD:/source/blender/freestyle/intern/winged_edge/Nature.h) で定義されており、この他にも `MATERIAL_BOUNDARY` やユーザで辺を直接指定できる `EDGE_MARK` も定義されているようである。
 
 
-#### ViewEdge
+#### [ViewEdge](https://www.blender.org/api/blender_python_api_2_78_release/freestyle.types.html#freestyle.types.ViewShape)
 
 [`/freestyle/intern/python/Interface1D/BPy_ViewEdge.h`](https://git.blender.org/gitweb/gitweb.cgi/blender.git/blob/HEAD:/source/blender/freestyle/intern/python/Interface1D/BPy_ViewEdge.h)
 
@@ -160,7 +158,7 @@ def get_object_name(stroke):
 ```
 
 
-#### Stroke
+#### [Stroke](https://www.blender.org/api/blender_python_api_2_78_release/freestyle.types.html#freestyle.types.Stroke)
 
 [`/freestyle/intern/stroke/Stroke.h`](https://git.blender.org/gitweb/gitweb.cgi/blender.git/blob/HEAD:/source/blender/freestyle/intern/stroke/Stroke.h)
 
@@ -180,11 +178,11 @@ def get_object_name(stroke):
 stub
 
 
-#### ViewShape
+#### [ViewShape](https://www.blender.org/api/blender_python_api_2_78_release/freestyle.types.html#freestyle.types.ViewShape)
 
 [`/freestyle/intern/python/BPy_ViewShape.h`](https://git.blender.org/gitweb/gitweb.cgi/blender.git/blob/HEAD:/source/blender/freestyle/intern/python/BPy_ViewShape.cpp)
 
-> [TODO] viewshape は freestyle へ入力された立体 (shape) みたいだけど... 詳しくは調べてみる
+freestyle へ入力された立体 (shape) について view vertex や view edge の情報を集約するクラスのようである
 
 
 
