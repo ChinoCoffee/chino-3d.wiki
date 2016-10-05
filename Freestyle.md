@@ -35,7 +35,7 @@ Freestyle では Blender Python API 向けの `mathutils` というモジュー�
 ### Freestyle
 
 
-Freestyle のコードは主に内部処理を担当する C++ とそれを利用するための Python wrapper に分かれる。
+Freestyle のコードは主に内部処理を担当する C++ とそれを利用するための Python wrapper 、SVG 出力アドオンに分かれる。
 
 Python のスクリプト自体は [type hints](https://www.python.org/dev/peps/pep-0484/) を利用していたりと、Python 3 の比較的新しい機能が使われているようである。
 
