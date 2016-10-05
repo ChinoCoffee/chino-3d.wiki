@@ -97,6 +97,9 @@ Freestyle から SVG を出力する Python のアドオンである。
 
 * [Blender 2.71.0 5c2d7f7 - API documentation » Addon Tutorial](https://www.blender.org/api/blender_python_api_2_71_release/info_tutorial_addon.html)
 
+* [Blender 2.65.5 - API documentation » Tips and Tricks](https://www.blender.org/api/blender_python_api_2_65_5/info_tips_and_tricks.html)
+
+
 ## Misc
 
 ### Interface0D, Interface1D
