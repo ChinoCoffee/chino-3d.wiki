@@ -88,7 +88,7 @@ Mac 版の場合 `/blender.app/Contents/Resources/2.78/scripts/freestyle/` に�
 
 #### 3) render_freestyle_svg.py
 
-Mac 版の配置場所は `/blender.app/Contents/Resources/2.78/scripts/addons/render_freestyle_svg.py`。
+Mac 版の場合 `/blender.app/Contents/Resources/2.78/scripts/addons/render_freestyle_svg.py` に配置されている。
 
 Freestyle から SVG を出力する Python のアドオン [Freestyle SVG Exporter](https://www.blender.org/manual/render/freestyle/export_svg.html) である。
 
