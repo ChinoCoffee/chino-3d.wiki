@@ -94,9 +94,9 @@ Freestyle から SVG を出力する Python のアドオン [Freestyle SVG Expor
 
 * [Blender 2.65.5 - API documentation » Tips and Tricks](https://www.blender.org/api/blender_python_api_2_65_5/info_tips_and_tricks.html)
 
-Blender repository 以外に GitHub にもリポジトリがある。ただこちらの方が古いバージョンっぽい。
+Blender の本家リポジトリ以外に GitHub にもリポジトリがある。
 
-[folkertdev/freestyle-svg-exporter](https://github.com/folkertdev/freestyle-svg-exporter)
+* [folkertdev/freestyle-svg-exporter](https://github.com/folkertdev/freestyle-svg-exporter)
 
 
 ## Misc
