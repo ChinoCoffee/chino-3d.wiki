@@ -100,7 +100,23 @@ Blender の本家リポジトリ以外に GitHub にもリポジトリがある�
 
 * [folkertdev/freestyle-svg-exporter](https://github.com/folkertdev/freestyle-svg-exporter)
 
-SVG レンダリング用に `SVGPathShader` と `SVGFillBuilder` というクラスが用意されている。
+SVG レンダリングを主に担当しているのは `SVGPathShader` と `SVGFillBuilder` というクラスである。
+
+アドオンを改造する場合は、以下のようにテスト用の blender ファイルを作成しコマンドラインでレンダリングするという手があるようだ。ただもっと良い方法があるかもしれない。
+
+```sh
+$ ~/blender/blender.app/Contents/MacOS/blender -b ~/Desktop/blender/fs_test.blend -x 1 -o //render -f 1 | grep -v "^Fra"
+Read new prefs: /Users/unikko/Library/Application Support/Blender/2.78/config/userpref.blend
+found bundled python: /Users/unikko/blender/blender.app/Contents/MacOS/../Resources/2.78/python
+read blend: /Users/unikko/Desktop/blender/fs_test.blend
+Saved: '/Users/unikko/Desktop/blender/render0001.png'
+ Time: 00:00.16 (Saving: 00:00.07)
+
+SVG Export: writing to /Users/unikko/Desktop/blender/render0001.svg
+
+Blender quit
+```
+
 
 
 ## Misc
