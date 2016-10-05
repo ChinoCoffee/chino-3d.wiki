@@ -161,8 +161,6 @@ def get_object_name(stroke):
 
 [`/freestyle/intern/stroke/Stroke.h`](https://git.blender.org/gitweb/gitweb.cgi/blender.git/blob/HEAD:/source/blender/freestyle/intern/stroke/Stroke.h)
 
-ストローク。
-
 以下のようにストロークの素材 `MediumType` がいくつか定義されているようである。
 
 ```C
@@ -181,7 +179,7 @@ stub
 
 [`/freestyle/intern/python/BPy_ViewShape.h`](https://git.blender.org/gitweb/gitweb.cgi/blender.git/blob/HEAD:/source/blender/freestyle/intern/python/BPy_ViewShape.cpp)
 
-freestyle へ入力された立体 (shape) について view vertex や view edge の情報を集約するクラスのようである
+freestyle へ入力された立体 (shape) について view vertex や view edge の情報を集約するクラスのようである。
 
 
 
