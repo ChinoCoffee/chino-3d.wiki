@@ -86,7 +86,7 @@ Mac 版の場合 `/blender.app/Contents/Resources/2.78/scripts/freestyle/` に�
 
 `parameter_editor.py` は Blender UI 用のパラメータエディタを提供する Python スクリプト。
 
-#### 3) render_freestyle_svg.py
+#### 3) SVG 出力アドオン
 
 Mac 版の場合 `/blender.app/Contents/Resources/2.78/scripts/addons/render_freestyle_svg.py` に配置されている。
 
