@@ -8,9 +8,7 @@
 
 * [Freestyle — Blender Manual](https://www.blender.org/manual/render/freestyle/index.html)
 
-## Blender API
-
-Python API のドキュメント。
+## Python API
 
 * [Blender 2.78.0 0b13b7a - API documentation » Freestyle Module (freestyle)](https://www.blender.org/api/blender_python_api_2_78_release/freestyle.html)
 
