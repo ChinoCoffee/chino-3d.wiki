@@ -158,7 +158,7 @@ class FEdge(Interface1D)
 
 feature edge のこと。辺のため２つの頂点 (vertex) で構築される。
 
-ポリゴン (shape) には様々な辺 (edge) が含まれているが、NPR で用いられるのはそのうちの一部だけである。代表的なものに `silhouette`, `border`, `crease`, `ridge`, `valley`, `suggestive contour` がある。Freestyle で使用される線は [`Nature.h`](https://git.blender.org/gitweb/gitweb.cgi/blender.git/blob/HEAD:/source/blender/freestyle/intern/winged_edge/Nature.h) で定義されており、この他にも `MATERIAL_BOUNDARY` やユーザで辺を直接指定できる `EDGE_MARK` も定義されているようである。
+ポリゴン (shape) には様々な辺 (edge) が含まれているが、NPR で最終的にレンダリングされるのはそのうちの一部だけである。代表的なものに `silhouette`, `border`, `crease`, `ridge`, `valley`, `suggestive contour` がある。Freestyle で使用される線は [`Nature.h`](https://git.blender.org/gitweb/gitweb.cgi/blender.git/blob/HEAD:/source/blender/freestyle/intern/winged_edge/Nature.h) で定義されており、この他にも `MATERIAL_BOUNDARY` やユーザで辺を直接指定できる `EDGE_MARK` も定義されているようである。
 
 
 #### [ViewEdge](https://www.blender.org/api/blender_python_api_2_78_release/freestyle.types.html#freestyle.types.ViewEdge)
