@@ -111,7 +111,7 @@ stub
 
 ### Python objects
 
-Python 用のオブジェクトは [`freestyle.types`](https://www.blender.org/api/blender_python_api_2_78_release/freestyle.types.html#module-freestyle.types) モジュールに含まれており、以下のように docstring 等が用意されている。
+Python 用のオブジェクトは [`freestyle.types`](https://www.blender.org/api/blender_python_api_2_78_release/freestyle.types.html#module-freestyle.types) モジュールに含まれている。
 
 
 ```python
