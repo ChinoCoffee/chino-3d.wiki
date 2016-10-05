@@ -49,7 +49,7 @@ C 拡張のオブジェクトは Python API の [`freestyle.types` の docs](htt
 
 #### 2) Python wrapper
 
-上記の C 拡張の Python wrapper や `style modules` を作成する際に利用する `Operator`, さらに `styles/` にいくつかのスタイルモジュールの例が用意されている。
+上記の C 拡張の Python wrapper やスタイルモジュールを作成する際に利用する複数の演算子 `Operator`, さらに `styles/` にいくつかのスタイルモジュールの例が用意されている。
 
 Mac 版の場合 `/blender.app/Contents/Resources/2.78/scripts/freestyle/` に配置されている。
 
