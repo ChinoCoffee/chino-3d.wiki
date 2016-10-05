@@ -105,7 +105,7 @@ Freestyle では操作される対象が 0D (pixel, vertex) と 1D (edge, stroke
 
 ### Unary と Binary
 
-stub
+Unary function は１つの入力で定義される関数。たとえば `++a` とか `-b` など。一方 Binary function は２つの入力で定義される関数。Freestyle だと２つの stroke を比較する関数などが用意されているようである。
 
 
 
