@@ -114,7 +114,7 @@ Blender quit
 $
 ```
 
-ただもっと良い方法があるかもしれない。以下のチュートリアルをあとで読んでみる。
+ただもっと良い方法があるかもしれない。以下のチュートリアルを後で読んでみる。
 
 * [Blender 2.71.0 5c2d7f7 - API documentation » Addon Tutorial](https://www.blender.org/api/blender_python_api_2_71_release/info_tutorial_addon.html)
 
@@ -125,7 +125,7 @@ $
 
 ### Interface0D, Interface1D
 
-Freestyle では操作対象が 0D と 1D と区別されており、それぞれについて演算 (Operators) が用意されている。0D はゼロ次元のエレメントである vertex や pixel など、1D は一次元のエレメントであるストロークや edge を扱うようである。
+Freestyle では操作対象が 0D と 1D と区別されており、それぞれについて演算 (Operators) が用意されている。0D はゼロ次元のエレメントである vertex や pixel など、1D は１次元のエレメントである stroke や edge を扱うようである。
 
 ### Unary と Binary
 
