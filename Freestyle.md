@@ -17,7 +17,9 @@ Freestyle の個人的なメモです。ファイルパス等は Mac OS X 版 Bl
 
 ## 論文
 
-* [Stéphane Grabli, Emmanuel Turquin, Frédo Durand, François Sillion: "Programmable rendering of line drawing from 3D scenes", ACM Transaction on Graphics, Volume 29, Issue 2, Article 18 - March 2010](http://sgrabli.net/research/linedrawing-tog2010-final.pdf)
+* Freestyle の実装が述べられている - [Stéphane Grabli, Emmanuel Turquin, Frédo Durand, François Sillion: "Programmable rendering of line drawing from 3D scenes", ACM Transaction on Graphics, Volume 29, Issue 2, Article 18 - March 2010](http://sgrabli.net/research/linedrawing-tog2010-final.pdf)
+
+* Non-photorealistic rendering (NPR) については、15年以上前で古いがこちらがまとまっている - [SIGGRAPH 99 Full Day Course: Non-Photorealistic Rendering](http://www.mrl.nyu.edu/publications/npr-course1999/)
 
 ## コード
 
