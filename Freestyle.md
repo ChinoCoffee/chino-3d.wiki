@@ -51,7 +51,7 @@ C 拡張のオブジェクトは Python API の [`freestyle.types` の docs](htt
 
 上記の C 拡張の Python wrapper や `style modules` を作成する際に利用する `Operator`, さらに `styles/` にいくつかのスタイルモジュールの例が用意されている。
 
-`/blender.app/Contents/Resources/2.78/scripts/freestyle/` に存在する。
+Mac 版の場合 `/blender.app/Contents/Resources/2.78/scripts/freestyle/` に配置されている。
 
 ```
 │       ├── freestyle
@@ -88,7 +88,7 @@ C 拡張のオブジェクトは Python API の [`freestyle.types` の docs](htt
 
 #### 3) render_freestyle_svg.py
 
-`/blender.app/Contents/Resources/2.78/scripts/addons/render_freestyle_svg.py`
+Mac 版の配置場所は `/blender.app/Contents/Resources/2.78/scripts/addons/render_freestyle_svg.py`
 
 Freestyle から SVG を出力する Python のアドオン [Freestyle SVG Exporter](https://www.blender.org/manual/render/freestyle/export_svg.html) である。
 
