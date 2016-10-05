@@ -40,8 +40,9 @@ Python のスクリプト自体は [type hints](https://www.python.org/dev/peps/
 
 #### 1) [git repository /freestyle](https://git.blender.org/gitweb/gitweb.cgi/blender.git/tree/HEAD:/source/blender/freestyle) 
 
-これは Freestyle 本体である。Python からは C 拡張として Blender 環境で `_freestyle` モジュールとしてアクセスできる。C 拡張のオブジェクトは Python API の [`freestyle.types`](https://www.blender.org/api/blender_python_api_2_78_release/freestyle.types.html#module-freestyle.types) にまとまっているようだ。
+これは Freestyle 本体である。Python からは C 拡張として Blender 環境で `_freestyle` モジュールとしてアクセスできる。
 
+C 拡張のオブジェクトは Python API の [`freestyle.types` の docs](https://www.blender.org/api/blender_python_api_2_78_release/freestyle.types.html#module-freestyle.types) が詳しい。
 
 
 #### 2) Python wrapper
