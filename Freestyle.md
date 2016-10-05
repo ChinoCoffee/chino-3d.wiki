@@ -92,17 +92,13 @@ Mac 版の配置場所は `/blender.app/Contents/Resources/2.78/scripts/addons/r
 
 Freestyle から SVG を出力する Python のアドオン [Freestyle SVG Exporter](https://www.blender.org/manual/render/freestyle/export_svg.html) である。
 
-* [Blender 2.71.0 5c2d7f7 - API documentation » Addon Tutorial](https://www.blender.org/api/blender_python_api_2_71_release/info_tutorial_addon.html)
-
-* [Blender 2.65.5 - API documentation » Tips and Tricks](https://www.blender.org/api/blender_python_api_2_65_5/info_tips_and_tricks.html)
-
 Blender の本家リポジトリ以外に GitHub にもリポジトリがある。しかし微妙にバージョンが古いような気がする。
 
 * [folkertdev/freestyle-svg-exporter](https://github.com/folkertdev/freestyle-svg-exporter)
 
 SVG レンダリングを主に担当しているのは `SVGPathShader` と `SVGFillBuilder` というクラスである。
 
-アドオンを改造する場合は、以下のようにテスト用の blender ファイルを作成しコマンドラインでレンダリングするという手があるようだ。ただもっと良い方法があるかもしれない。
+アドオンを改造する場合は、以下のようにテスト用の blender ファイルを作成しコマンドラインでレンダリングするという手があるようだ。
 
 ```sh
 $ ~/blender/blender.app/Contents/MacOS/blender -b ~/Desktop/blender/fs_test.blend -x 1 -o //render -f 1 | grep -v "^Fra"
@@ -115,8 +111,14 @@ Saved: '/Users/unikko/Desktop/blender/render0001.png'
 SVG Export: writing to /Users/unikko/Desktop/blender/render0001.svg
 
 Blender quit
+$
 ```
 
+ただもっと良い方法があるかもしれない。以下のチュートリアルをあとで読んでみる。
+
+* [Blender 2.71.0 5c2d7f7 - API documentation » Addon Tutorial](https://www.blender.org/api/blender_python_api_2_71_release/info_tutorial_addon.html)
+
+* [Blender 2.65.5 - API documentation » Tips and Tricks](https://www.blender.org/api/blender_python_api_2_65_5/info_tips_and_tricks.html)
 
 
 ## Misc
