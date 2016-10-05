@@ -22,7 +22,7 @@ ACM Transaction on Graphics, Volume 29, Issue 2, Article 18 - March 2010](http:/
 
 ## コード
 
-上記の Python API の `freestyle.types` を参照すると良い
+上記の Python API の [`freestyle.types`](https://www.blender.org/api/blender_python_api_2_78_release/freestyle.types.html#module-freestyle.types) を参照する
 
 ### mathutils
 
