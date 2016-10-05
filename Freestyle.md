@@ -41,14 +41,14 @@ Freestyle のコードは主に内部処理を担当する C++ とそれを利�
 Python のスクリプト自体は [type hints](https://www.python.org/dev/peps/pep-0484/) を利用していたりと、Python 3 の比較的新しい機能が使われているようである。
 
 
-#### 1) [git repository /freestyle](https://git.blender.org/gitweb/gitweb.cgi/blender.git/tree/HEAD:/source/blender/freestyle)  (C++ extension)
+#### 1) [git repository /freestyle](https://git.blender.org/gitweb/gitweb.cgi/blender.git/tree/HEAD:/source/blender/freestyle) 
 
-これは C++ 拡張としてコンパイルされ Blender 環境で `_freestyle` モジュールとして提供されている。
+これは Freestyle 本体である。Python からは C 拡張として Blender 環境で `_freestyle` モジュールとしてアクセスできる。
 
 
 #### 2) Python wrapper
 
-上記の C++ 拡張の Python wrapper や `style modules` を作成する際に利用する `Operator` が定義されている。
+上記の C 拡張の Python wrapper や `style modules` を作成する際に利用する `Operator`, さらに `styles/` にいくつかのスタイルモジュールの例が用意されている。
 
 `/blender.app/Contents/Resources/2.78/scripts/freestyle/` に存在する。
 
