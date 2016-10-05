@@ -125,8 +125,7 @@ $
 
 ### Interface0D, Interface1D
 
-Freestyle では操作される対象が 0D (pixel, vertex) と 1D (edge, stroke) と区別されており、それぞれについて演算 (Operators) が用意されている。
-
+Freestyle では操作対象が 0D と 1D と区別されており、それぞれについて演算 (Operators) が用意されている。0D はゼロ次元のエレメントである vertex や pixel など、1D は一次元のエレメントであるストロークや edge を扱うようである。
 
 ### Unary と Binary
 
