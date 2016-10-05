@@ -89,7 +89,7 @@ Python のスクリプト自体は [type hints](https://www.python.org/dev/peps/
 
 `/blender.app/Contents/Resources/2.78/scripts/addons/render_freestyle_svg.py`
 
-Freestyle から SVG を出力する Python のアドオンである。
+Freestyle から SVG を出力する Python のアドオン [Freestyle SVG Exporter](https://www.blender.org/manual/render/freestyle/export_svg.html) である。
 
 * [Blender 2.71.0 5c2d7f7 - API documentation » Addon Tutorial](https://www.blender.org/api/blender_python_api_2_71_release/info_tutorial_addon.html)
 
