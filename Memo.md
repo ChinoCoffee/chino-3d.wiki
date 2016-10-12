@@ -122,6 +122,13 @@ VR などで表現されるキャラクターモーション生成において�
 自然な中割りを生成するには easing function だけでなくアグレッシブな輪郭線の変形操作も必要かもしれない。
 
 
+### これから読む
+
+* Vector Graphics Animation with Time-Varying Topology: Boris Dalstein, Rémi Ronfard, Michiel van de Panne
+* Data-driven Segmentation and Labeling of Freehand Sketches: Zhe Huang Hongbo Fu Rynson W.H. Lau
+* Computing Smooth Surface Contours with Accurate Topology: Pierre Bénard, Aaron Hertzmann, Michael Kass
+* Active Strokes: Coherent Line Stylization for Animated 3D Models: Pierre Bénard, Jingwan Lu, Forrester Cole, Adam Finkelstein, Joëlle Thollot
+
 # 参考文献
 
 <a name="ref1">[1] Snowden, R. J., Thompson, P., & Troscianko, T. (2006). Basic vision: An introduction to visual perception. Oxford: Oxford University Press.</a>
