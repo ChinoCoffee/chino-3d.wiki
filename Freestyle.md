@@ -24,8 +24,8 @@ Freestyle の個人的なメモです。ファイルパス等は Mac OS X 版 Bl
 
 Freestyle はもともと NPR 研究のために開発された独立したソフトウェアであり、このバージョンは [SourceForge](http://freestyle.sourceforge.net/doc/html/index.html) からダウンロードすることができる。このソフトウェアは 3DS 形式を入力としている。その後、[Tamito Kajiyama (T.K.) 氏](https://developer.blender.org/p/kjym3/) を中心に Blender へのインテグレーションが行われた。現在も開発が続けられている。
 
-* [Blenderyard](https://blenderyard.wordpress.com/) - 開発の進捗等が記されている。
-* [Freestyle integration into Blender](https://freestyleintegration.wordpress.com/) - 開発の進捗等が記されている。
+* [Freestyle integration into Blender](https://freestyleintegration.wordpress.com/) - 主に Freestyle の Blender へのインテグレーションの進捗等が掲載されている。
+* [Blenderyard](https://blenderyard.wordpress.com/) - Freestyle 以外も含まれるが、様々な実験などが掲載されている。
 * [Development of Blender's Non-Photorealistic Rendering Capabilities](https://wiki.blender.org/index.php/User:Kjym3/DevFundProject) - こちらにプロジェクトのプロポーサルとレポートが掲載されている。
 * [Interview: Tamito Kajiyama from Freestyle](http://blenderdiplom.com/en/interviews/562-interview-tamito-kajiyama-from-freestyle.html) - Tamito Kajiyama 氏のインタビュー。もともと研究のために開発された Freestyle をいかに実践的なソフトウェアとして Blender にインテーグレーションしていったのか、またぶつかった困難等が語られている。Freestyle のインターフェースについて、ノードベースで実現するという選択肢も最初はあったらしい。
 
