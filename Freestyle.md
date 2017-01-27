@@ -13,11 +13,26 @@ Freestyle の個人的なメモです。ファイルパス等は Mac OS X 版 Bl
 * [Blender 2.78.0 0b13b7a - API documentation » Freestyle Module (freestyle)](https://www.blender.org/api/blender_python_api_2_78_release/freestyle.html)
 
 
-
+* [Style Module Documentation](http://freestyle.sourceforge.net/doc/html/StyleModuleDocumentation.html) - SourceForge 版のドキュメントである。Freestyle の開発は Blender へ移行したので十年近くメンテナンスされていないが、現行のものと比較してみても良いかもしれない。
 
 ## 論文
 
-* Freestyle の実装が述べられている - [Stéphane Grabli, Emmanuel Turquin, Frédo Durand, François Sillion: "Programmable rendering of line drawing from 3D scenes", ACM Transaction on Graphics, Volume 29, Issue 2, Article 18 - March 2010](http://sgrabli.net/research/linedrawing-tog2010-final.pdf)
+* [Stéphane Grabli, Emmanuel Turquin, Frédo Durand, François Sillion: "Programmable rendering of line drawing from 3D scenes", ACM Transaction on Graphics, Volume 29, Issue 2, Article 18 - March 2010](http://sgrabli.net/research/linedrawing-tog2010-final.pdf) - Freestyle の実装が述べられている
+
+
+## Integration into Blender 
+
+Freestyle はもともと NPR 研究のために開発された独立したソフトウェアであり、このバージョンは [SourceForge](http://freestyle.sourceforge.net/doc/html/index.html) からダウンロードすることができる。このソフトウェアは 3DS 形式を入力としている。その後、[Tamito Kajiyama (T.K.) 氏](https://developer.blender.org/p/kjym3/) を中心に Blender へのインテグレーションが行われた。現在も開発が続けられている。
+
+### Blog
+
+* [Blenderyard](https://blenderyard.wordpress.com/)
+* [Freestyle integration into Blender](https://freestyleintegration.wordpress.com/)
+
+### Misc
+
+* [Interview: Tamito Kajiyama from Freestyle](http://blenderdiplom.com/en/interviews/562-interview-tamito-kajiyama-from-freestyle.html) - Tamito Kajiyama 氏のインタビュー。もともと研究のために開発された Freestyle をいかに実践的なソフトウェアとして Blender にインテーグレーションしていったのか、またぶつかった困難などの話が掲載されている。Freestyle のインターフェースについて、ノードベースで実現するという選択肢も最初はあったらしい。
+
 
 ## コード
 
@@ -112,11 +127,7 @@ Blender quit
 $
 ```
 
-ただもっと良い方法があるかもしれない。以下のチュートリアルを後で読んでみる。
-
-* [Blender 2.71.0 5c2d7f7 - API documentation » Addon Tutorial](https://www.blender.org/api/blender_python_api_2_71_release/info_tutorial_addon.html)
-
-* [Blender 2.65.5 - API documentation » Tips and Tricks](https://www.blender.org/api/blender_python_api_2_65_5/info_tips_and_tricks.html)
+Blender のアドオン開発については nutti 氏の[はじめてのBlenderアドオン開発](https://www.gitbook.com/book/nutti/introduction-to-add-on-development-in-blender/details)で詳細に解説されている。
 
 
 ## Misc
