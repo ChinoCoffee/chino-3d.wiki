@@ -13,7 +13,7 @@ Freestyle の個人的なメモです。ファイルパス等は Mac OS X 版 Bl
 * [Blender 2.78.0 0b13b7a - API documentation » Freestyle Module (freestyle)](https://www.blender.org/api/blender_python_api_2_78_release/freestyle.html)
 
 
-* [Style Module Documentation](http://freestyle.sourceforge.net/doc/html/StyleModuleDocumentation.html) - SourceForge 版のドキュメントである。Freestyle の開発は Blender へ移行したので十年近くメンテナンスされていないが、現行のものと比較してみても良いかもしれない。
+* [Style Module Documentation](http://freestyle.sourceforge.net/doc/html/StyleModuleDocumentation.html) - SourceForge 版の Style Module のドキュメントである。Freestyle の開発は Blender へ移行したので十年近くメンテナンスされていないが、現行のものと比較してみても良いかもしれない。
 
 ## 論文
 
@@ -31,7 +31,7 @@ Freestyle はもともと NPR 研究のために開発された独立したソ�
 
 ### Misc
 
-* [Interview: Tamito Kajiyama from Freestyle](http://blenderdiplom.com/en/interviews/562-interview-tamito-kajiyama-from-freestyle.html) - Tamito Kajiyama 氏のインタビュー。もともと研究のために開発された Freestyle をいかに実践的なソフトウェアとして Blender にインテーグレーションしていったのか、またぶつかった困難などの話が掲載されている。Freestyle のインターフェースについて、ノードベースで実現するという選択肢も最初はあったらしい。
+* [Interview: Tamito Kajiyama from Freestyle](http://blenderdiplom.com/en/interviews/562-interview-tamito-kajiyama-from-freestyle.html) - Tamito Kajiyama 氏のインタビュー。もともと研究のために開発された Freestyle をいかに実践的なソフトウェアとして Blender にインテーグレーションしていったのか、またぶつかった困難等が語られている。Freestyle のインターフェースについて、ノードベースで実現するという選択肢も最初はあったらしい。
 
 
 ## コード
