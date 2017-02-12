@@ -123,7 +123,7 @@ Blender quit
 $
 ```
 
-Blender のアドオン開発については nutti 氏の[はじめてのBlenderアドオン開発](https://www.gitbook.com/book/nutti/introduction-to-add-on-development-in-blender/details)で詳細に解説されている。
+Blender のアドオン開発については nutti 氏の[はじめてのBlenderアドオン開発](https://nutti.gitbooks.io/introduction-to-add-on-development-in-blender/content/)で詳細に解説されている。
 
 
 ## Misc
